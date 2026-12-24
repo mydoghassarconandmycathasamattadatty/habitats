@@ -29,6 +29,7 @@ public class HabitatModItems {
 	public static final DeferredItem<Item> STRIPPED_GUM_LOG = block(HabitatModBlocks.STRIPPED_GUM_LOG);
 	public static final DeferredItem<Item> GUM_LEAF_LITTER = REGISTRY.register(HabitatModBlocks.GUM_LEAF_LITTER.getId().getPath(), () -> new GumLeafLitterDisplayItem(HabitatModBlocks.GUM_LEAF_LITTER.get(), new Item.Properties()));
 	public static final DeferredItem<Item> STRIPPED_GUM_WOOD = block(HabitatModBlocks.STRIPPED_GUM_WOOD);
+	public static final DeferredItem<Item> GUM_LEAVES = block(HabitatModBlocks.GUM_LEAVES);
 
 	// Start of user code block custom items
 	// End of user code block custom items
