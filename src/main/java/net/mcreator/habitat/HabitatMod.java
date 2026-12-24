@@ -21,7 +21,6 @@ import net.minecraft.network.FriendlyByteBuf;
 import net.mcreator.habitat.init.HabitatModTabs;
 import net.mcreator.habitat.init.HabitatModItems;
 import net.mcreator.habitat.init.HabitatModBlocks;
-import net.mcreator.habitat.init.HabitatModBlockEntities;
 
 import java.util.concurrent.ConcurrentLinkedQueue;
 import java.util.Map;
@@ -42,7 +41,7 @@ public class HabitatMod {
 		modEventBus.addListener(this::registerNetworking);
 
 		HabitatModBlocks.REGISTRY.register(modEventBus);
-		HabitatModBlockEntities.REGISTRY.register(modEventBus);
+
 		HabitatModItems.REGISTRY.register(modEventBus);
 
 		HabitatModTabs.REGISTRY.register(modEventBus);

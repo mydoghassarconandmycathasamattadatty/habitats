@@ -11,7 +11,6 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.LeavesBlock;
 import net.minecraft.world.level.GrassColor;
 import net.minecraft.world.level.BlockGetter;
-import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
 import net.minecraft.client.renderer.BiomeColors;
 
@@ -20,11 +19,6 @@ import net.mcreator.habitat.init.HabitatModBlocks;
 public class GumLeavesBlock extends LeavesBlock {
 	public GumLeavesBlock() {
 		super(BlockBehaviour.Properties.of().sound(SoundType.AZALEA_LEAVES).strength(0.1f).noOcclusion());
-	}
-
-	@Override
-	public boolean skipRendering(BlockState state, BlockState adjacentBlockState, Direction side) {
-		return adjacentBlockState.getBlock() == this ? true : super.skipRendering(state, adjacentBlockState, side);
 	}
 
 	@Override

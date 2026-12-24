@@ -2,14 +2,14 @@
   "_fv": 73,
   "_type": "plant",
   "definition": {
-    "renderType": 120,
-    "texture": "leaflitter",
+    "renderType": 2,
+    "texture": "deadleaflitter",
     "textureBottom": "",
-    "customModelName": "Cross model",
-    "itemTexture": "fallengumleaves",
+    "customModelName": "fallenleaflitternotint:default",
+    "itemTexture": "deadgumleaves",
     "particleTexture": "",
-    "tintType": "Foliage",
-    "isItemTinted": true,
+    "tintType": "No tint",
+    "isItemTinted": false,
     "plantType": "normal",
     "suspiciousStewEffect": "SPEED",
     "suspiciousStewDuration": 100,
@@ -61,7 +61,7 @@
     "isWaterloggable": false,
     "isCustomSoundType": false,
     "soundOnStep": {
-      "value": "PLANT"
+      "value": "PINK_PETALS"
     },
     "breakSound": {
       "value": ""

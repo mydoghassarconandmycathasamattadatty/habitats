@@ -20,7 +20,7 @@
     "tintType": "Grass",
     "isItemTinted": true,
     "hasTransparency": false,
-    "connectedSides": true,
+    "connectedSides": false,
     "transparencyType": "SOLID",
     "disableOffset": false,
     "boundingBoxes": [
