@@ -1,6 +1,7 @@
+
 {
   "parent": "habitat:displaysettings/toootoo",
   "textures": {
-    "particle": "habitat:block/recent"
+    "particle": "habitat:block/gumleavesblock"
   }
 }

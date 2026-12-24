@@ -1,3 +1,6 @@
 {
-  "parent": "habitat:displaysettings/toootoo"
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "habitat:item/fallengumleaves"
+  }
 }

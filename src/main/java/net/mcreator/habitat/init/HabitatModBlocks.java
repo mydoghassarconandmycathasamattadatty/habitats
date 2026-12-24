@@ -26,6 +26,7 @@ import net.mcreator.habitat.block.GumLeafLitterBlock;
 import net.mcreator.habitat.block.GumFenceGateBlock;
 import net.mcreator.habitat.block.GumFenceBlock;
 import net.mcreator.habitat.block.GumButtonBlock;
+import net.mcreator.habitat.block.FallenGumLeavesBlock;
 import net.mcreator.habitat.HabitatMod;
 
 public class HabitatModBlocks {
@@ -43,6 +44,7 @@ public class HabitatModBlocks {
 	public static final DeferredBlock<Block> STRIPPED_GUM_WOOD = REGISTRY.register("stripped_gum_wood", StrippedGumWoodBlock::new);
 	public static final DeferredBlock<Block> GUM_LEAVES = REGISTRY.register("gum_leaves", GumLeavesBlock::new);
 	public static final DeferredBlock<Block> GUM_LEAF_LITTER = REGISTRY.register("gum_leaf_litter", GumLeafLitterBlock::new);
+	public static final DeferredBlock<Block> FALLEN_GUM_LEAVES = REGISTRY.register("fallen_gum_leaves", FallenGumLeavesBlock::new);
 
 	// Start of user code block custom blocks
 	// End of user code block custom blocks
@@ -51,11 +53,13 @@ public class HabitatModBlocks {
 		@SubscribeEvent
 		public static void blockColorLoad(RegisterColorHandlersEvent.Block event) {
 			GumLeavesBlock.blockColorLoad(event);
+			FallenGumLeavesBlock.blockColorLoad(event);
 		}
 
 		@SubscribeEvent
 		public static void itemColorLoad(RegisterColorHandlersEvent.Item event) {
 			GumLeavesBlock.itemColorLoad(event);
+			FallenGumLeavesBlock.itemColorLoad(event);
 		}
 	}
 }

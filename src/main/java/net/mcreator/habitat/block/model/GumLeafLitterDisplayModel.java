@@ -19,6 +19,6 @@ public class GumLeafLitterDisplayModel extends GeoModel<GumLeafLitterDisplayItem
 
 	@Override
 	public ResourceLocation getTextureResource(GumLeafLitterDisplayItem entity) {
-		return ResourceLocation.parse("habitat:textures/block/recent.png");
+		return ResourceLocation.parse("habitat:textures/block/gumleavesblock.png");
 	}
 }

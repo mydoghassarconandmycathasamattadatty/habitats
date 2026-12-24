@@ -37,6 +37,7 @@ public class HabitatModTabs {
 				tabData.accept(HabitatModBlocks.STRIPPED_GUM_WOOD.get().asItem());
 				tabData.accept(HabitatModBlocks.GUM_LEAVES.get().asItem());
 				tabData.accept(HabitatModBlocks.GUM_LEAF_LITTER.get().asItem());
+				tabData.accept(HabitatModBlocks.FALLEN_GUM_LEAVES.get().asItem());
 			}).build());
 
 	@SubscribeEvent
@@ -53,6 +54,8 @@ public class HabitatModTabs {
 			tabData.accept(HabitatModBlocks.GUM_BUTTON.get().asItem());
 			tabData.accept(HabitatModBlocks.STRIPPED_GUM_LOG.get().asItem());
 			tabData.accept(HabitatModBlocks.STRIPPED_GUM_WOOD.get().asItem());
+		} else if (tabData.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
+			tabData.accept(HabitatModBlocks.FALLEN_GUM_LEAVES.get().asItem());
 		}
 	}
 }

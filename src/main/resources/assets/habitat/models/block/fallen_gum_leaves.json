@@ -1,0 +1,8 @@
+{
+  "parent": "block/tinted_cross",
+  "textures": {
+    "cross": "habitat:block/leaflitter",
+    "particle": "habitat:block/leaflitter"
+  },
+  "render_type": "cutout"
+}

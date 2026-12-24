@@ -68,7 +68,7 @@ public class GumLeafLitterBlock extends BaseEntityBlock implements EntityBlock {
 	@Override
 	public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
 
-		return box(0, 0, 0, 16, 0.1, 16);
+		return box(0, 0, 0, 16, 0.3, 16);
 	}
 
 	@Override

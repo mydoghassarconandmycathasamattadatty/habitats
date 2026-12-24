@@ -354,6 +354,22 @@
           "src/main/java/net/mcreator/habitat/block/renderer/GumLeafLitterTileRenderer.java"
         ]
       }
+    },
+    {
+      "name": "FallenGumLeaves",
+      "type": "plant",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fallen_gum_leaves",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/habitat/loot_table/blocks/fallen_gum_leaves.json",
+          "src/main/resources/assets/habitat/models/block/fallen_gum_leaves.json",
+          "src/main/java/net/mcreator/habitat/block/FallenGumLeavesBlock.java",
+          "src/main/resources/assets/habitat/blockstates/fallen_gum_leaves.json",
+          "src/main/resources/assets/habitat/models/item/fallen_gum_leaves.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -393,6 +409,7 @@
       "block.habitat.gum_leaves": "Gum Leaves",
       "block.habitat.gum_slab": "Gum Slab",
       "item_group.habitat.habitat": "Habitats",
+      "block.habitat.fallen_gum_leaves": "Fallen Gum Leaves",
       "block.habitat.gum_pressure_plate": "Gum Pressure Plate",
       "block.habitat.gum_log": "Gum Log",
       "block.habitat.gum_fence": "Gum Fence",

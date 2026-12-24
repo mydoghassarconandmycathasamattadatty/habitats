@@ -2,7 +2,7 @@
   "_fv": 73,
   "_type": "animatedblock",
   "definition": {
-    "texture": "recent",
+    "texture": "gumleavesblock",
     "textureTop": "",
     "textureLeft": "",
     "textureFront": "",
@@ -14,7 +14,7 @@
     "emissiveRendering": false,
     "displayFluidOverlay": false,
     "animateBlockItem": false,
-    "itemTexture": "",
+    "itemTexture": "fallengumleaves",
     "particleTexture": "",
     "tintType": "No tint",
     "isItemTinted": false,
@@ -28,7 +28,7 @@
         "my": 0.0,
         "mz": 0.0,
         "Mx": 16.0,
-        "My": 0.1,
+        "My": 0.30000000000000004,
         "Mz": 16.0,
         "subtract": false
       }
