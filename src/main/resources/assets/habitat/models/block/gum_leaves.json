@@ -1,0 +1,7 @@
+{
+  "parent": "block/leaves",
+  "textures": {
+    "all": "habitat:block/gumleaves",
+    "particle": "habitat:block/gumleaves"
+  }
+}
