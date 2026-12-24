@@ -1,11 +1,5 @@
 package net.mcreator.habitat.block.model;
 
-import software.bernie.geckolib.model.GeoModel;
-
-import net.minecraft.resources.ResourceLocation;
-
-import net.mcreator.habitat.block.entity.GumLeafLitterTileEntity;
-
 public class GumLeafLitterBlockModel extends GeoModel<GumLeafLitterTileEntity> {
 	@Override
 	public ResourceLocation getAnimationResource(GumLeafLitterTileEntity animatable) {
