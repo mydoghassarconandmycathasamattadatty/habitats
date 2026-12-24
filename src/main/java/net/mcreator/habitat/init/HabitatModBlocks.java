@@ -9,6 +9,7 @@ import net.neoforged.neoforge.registries.DeferredBlock;
 
 import net.minecraft.world.level.block.Block;
 
+import net.mcreator.habitat.block.StrippedGumWoodBlock;
 import net.mcreator.habitat.block.StrippedGumLogBlock;
 import net.mcreator.habitat.block.GumWoodBlock;
 import net.mcreator.habitat.block.GumStairsBlock;
@@ -33,6 +34,7 @@ public class HabitatModBlocks {
 	public static final DeferredBlock<Block> GUM_PRESSURE_PLATE = REGISTRY.register("gum_pressure_plate", GumPressurePlateBlock::new);
 	public static final DeferredBlock<Block> GUM_BUTTON = REGISTRY.register("gum_button", GumButtonBlock::new);
 	public static final DeferredBlock<Block> STRIPPED_GUM_LOG = REGISTRY.register("stripped_gum_log", StrippedGumLogBlock::new);
+	public static final DeferredBlock<Block> STRIPPED_GUM_WOOD = REGISTRY.register("stripped_gum_wood", StrippedGumWoodBlock::new);
 	// Start of user code block custom blocks
 	// End of user code block custom blocks
 }

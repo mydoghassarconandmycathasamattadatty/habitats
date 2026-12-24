@@ -301,12 +301,29 @@
       "metadata": {
         "files": []
       }
+    },
+    {
+      "name": "StrippedGumWood",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stripped_gum_wood",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/habitat/loot_table/blocks/stripped_gum_wood.json",
+          "src/main/java/net/mcreator/habitat/block/StrippedGumWoodBlock.java",
+          "src/main/resources/assets/habitat/models/item/stripped_gum_wood.json",
+          "src/main/resources/assets/habitat/models/block/stripped_gum_wood.json",
+          "src/main/resources/assets/habitat/blockstates/stripped_gum_wood.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {
     "BLOCKS:minecraft:mineable/axe": [
+      "~CUSTOM:StrippedGumWood",
       "~CUSTOM:StrippedGumLog",
       "~CUSTOM:GumPlanks",
       "~CUSTOM:GumLog",
@@ -325,15 +342,16 @@
   "tab_element_order": {},
   "language_map": {
     "en_us": {
-      "item_group.habitat.habitat": "Habitat",
       "block.habitat.gum_wood": "Gum Wood",
+      "block.habitat.stripped_gum_log": "Stripped Gum Log",
+      "block.habitat.stripped_gum_wood": "Stripped Gum Log",
+      "block.habitat.gum_planks": "Gum Planks",
+      "block.habitat.gum_slab": "Gum Slab",
+      "item_group.habitat.habitat": "Habitats",
       "block.habitat.gum_pressure_plate": "Gum Pressure Plate",
       "block.habitat.gum_log": "Gum Log",
       "block.habitat.gum_fence": "Gum Fence",
-      "block.habitat.stripped_gum_log": "Stripped Gum Log",
-      "block.habitat.gum_planks": "Gum Planks",
       "block.habitat.gum_button": "Gum Button",
-      "block.habitat.gum_slab": "Gum Slab",
       "block.habitat.gum_stairs": "Gum Stairs",
       "block.habitat.gum_fence_gate": "Gum Fence Gate"
     }
@@ -353,8 +371,11 @@
     "requiredMods": [],
     "dependencies": [],
     "dependants": [],
-    "mcreatorDependencies": [],
+    "mcreatorDependencies": [
+      "geckolib"
+    ],
     "currentGenerator": "neoforge-1.21.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
     "modElementsPackage": "net.mcreator.habitat"
   },
   "mcreatorVersion": 202400452410

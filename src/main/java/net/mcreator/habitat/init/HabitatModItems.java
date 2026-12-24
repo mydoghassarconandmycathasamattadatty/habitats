@@ -26,6 +26,7 @@ public class HabitatModItems {
 	public static final DeferredItem<Item> GUM_PRESSURE_PLATE = block(HabitatModBlocks.GUM_PRESSURE_PLATE);
 	public static final DeferredItem<Item> GUM_BUTTON = block(HabitatModBlocks.GUM_BUTTON);
 	public static final DeferredItem<Item> STRIPPED_GUM_LOG = block(HabitatModBlocks.STRIPPED_GUM_LOG);
+	public static final DeferredItem<Item> STRIPPED_GUM_WOOD = block(HabitatModBlocks.STRIPPED_GUM_WOOD);
 
 	// Start of user code block custom items
 	// End of user code block custom items

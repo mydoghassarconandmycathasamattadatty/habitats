@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "habitat:block/strippedgum",
+    "up": "habitat:block/strippedgum",
+    "north": "habitat:block/strippedgum",
+    "east": "habitat:block/strippedgum",
+    "south": "habitat:block/strippedgum",
+    "west": "habitat:block/strippedgum",
+    "particle": "habitat:block/strippedgum"
+  },
+  "render_type": "solid"
+}
