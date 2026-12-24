@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "habitat:block/gum_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "habitat:block/gum_log"
+    },
+    "axis=z": {
+      "model": "habitat:block/gum_log",
+      "x": 90
+    }
+  }
+}

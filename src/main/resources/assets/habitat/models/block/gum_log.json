@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "habitat:block/gum_log_top",
+    "up": "habitat:block/gum_log_top",
+    "north": "habitat:block/gum_log_side",
+    "east": "habitat:block/gum_log_side",
+    "south": "habitat:block/gum_log_side",
+    "west": "habitat:block/gum_log_side",
+    "particle": "habitat:block/gum_log_top"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_slab",
+  "category": "building",
+  "pattern": [
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "habitat:gum_planks"
+    }
+  },
+  "result": {
+    "id": "habitat:gum_slab",
+    "count": 6
+  }
+}

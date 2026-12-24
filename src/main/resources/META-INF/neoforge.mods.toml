@@ -28,6 +28,12 @@ authors="duketrewin, MCreator"
     side="BOTH"
 
 
+[[dependencies.habitat]]
+    modId="geckolib"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
 
 
 # Start of user code block dependencies configuration

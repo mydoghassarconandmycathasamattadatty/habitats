@@ -18,6 +18,11 @@ import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.FriendlyByteBuf;
 
+import net.mcreator.habitat.init.HabitatModTabs;
+import net.mcreator.habitat.init.HabitatModItems;
+import net.mcreator.habitat.init.HabitatModBlocks;
+import net.mcreator.habitat.init.HabitatModBlockEntities;
+
 import java.util.concurrent.ConcurrentLinkedQueue;
 import java.util.Map;
 import java.util.List;
@@ -35,6 +40,12 @@ public class HabitatMod {
 		// End of user code block mod constructor
 		NeoForge.EVENT_BUS.register(this);
 		modEventBus.addListener(this::registerNetworking);
+
+		HabitatModBlocks.REGISTRY.register(modEventBus);
+		HabitatModBlockEntities.REGISTRY.register(modEventBus);
+		HabitatModItems.REGISTRY.register(modEventBus);
+
+		HabitatModTabs.REGISTRY.register(modEventBus);
 
 		// Start of user code block mod init
 		// End of user code block mod init
