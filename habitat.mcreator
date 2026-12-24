@@ -349,6 +349,40 @@
           "src/main/resources/assets/habitat/models/item/fallen_gum_leaves.json"
         ]
       }
+    },
+    {
+      "name": "Axerightclick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "axerightclick",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/habitat/procedures/AxerightclickProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -375,6 +409,14 @@
     ],
     "BLOCKS:minecraft:stairs": [
       "~CUSTOM:GumStairs"
+    ],
+    "ITEMS:minecraft:axe": [
+      "Items.NETHERITE_AXE",
+      "Items.DIAMOND_AXE",
+      "Items.WOODEN_AXE",
+      "Items.STONE_AXE",
+      "Items.IRON_AXE",
+      "Items.GOLDEN_AXE"
     ]
   },
   "tab_element_order": {},
