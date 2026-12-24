@@ -9,7 +9,6 @@ import net.neoforged.neoforge.registries.DeferredBlock;
 
 import net.minecraft.world.level.block.Block;
 
-import net.mcreator.habitat.block.PoopBlock;
 import net.mcreator.habitat.HabitatMod;
 
 public class HabitatModBlocks {
