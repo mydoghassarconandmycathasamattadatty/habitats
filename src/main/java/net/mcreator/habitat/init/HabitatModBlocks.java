@@ -22,6 +22,7 @@ import net.mcreator.habitat.block.GumPressurePlateBlock;
 import net.mcreator.habitat.block.GumPlanksBlock;
 import net.mcreator.habitat.block.GumLogBlock;
 import net.mcreator.habitat.block.GumLeavesBlock;
+import net.mcreator.habitat.block.GumLeafLitterBlock;
 import net.mcreator.habitat.block.GumFenceGateBlock;
 import net.mcreator.habitat.block.GumFenceBlock;
 import net.mcreator.habitat.block.GumButtonBlock;
@@ -41,6 +42,7 @@ public class HabitatModBlocks {
 	public static final DeferredBlock<Block> STRIPPED_GUM_LOG = REGISTRY.register("stripped_gum_log", StrippedGumLogBlock::new);
 	public static final DeferredBlock<Block> STRIPPED_GUM_WOOD = REGISTRY.register("stripped_gum_wood", StrippedGumWoodBlock::new);
 	public static final DeferredBlock<Block> GUM_LEAVES = REGISTRY.register("gum_leaves", GumLeavesBlock::new);
+	public static final DeferredBlock<Block> GUM_LEAF_LITTER = REGISTRY.register("gum_leaf_litter", GumLeafLitterBlock::new);
 
 	// Start of user code block custom blocks
 	// End of user code block custom blocks

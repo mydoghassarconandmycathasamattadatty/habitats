@@ -1,21 +1,7 @@
 
 package net.mcreator.habitat.block;
 
-import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
-import net.neoforged.api.distmarker.OnlyIn;
-import net.neoforged.api.distmarker.Dist;
-
-import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.block.SoundType;
-import net.minecraft.world.level.block.LeavesBlock;
-import net.minecraft.world.level.GrassColor;
-import net.minecraft.world.level.BlockGetter;
-import net.minecraft.core.Direction;
-import net.minecraft.core.BlockPos;
-import net.minecraft.client.renderer.BiomeColors;
-
-import net.mcreator.habitat.init.HabitatModBlocks;
+import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
 
 public class GumLeavesBlock extends LeavesBlock {
 	public GumLeavesBlock() {
