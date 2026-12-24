@@ -14,24 +14,21 @@ authors="duketrewin, MCreator"
 # End of user code block mod configuration
 
 [[dependencies.habitat]]
-modId="neoforge"
-type="required"
-versionRange="[21.1.65,)"
-ordering="AFTER"
-side="BOTH"
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.65,)"
+    ordering="AFTER"
+    side="BOTH"
 
 [[dependencies.habitat]]
-modId="minecraft"
-type="required"
-versionRange="[1.21.1]"
-ordering="AFTER"
-side="BOTH"
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="AFTER"
+    side="BOTH"
 
 
 
-
-[[mixins]]
-    config="mixins.habitat.json"
 
 # Start of user code block dependencies configuration
 # End of user code block dependencies configuration
