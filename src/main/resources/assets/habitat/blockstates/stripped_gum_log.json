@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "habitat:block/stripped_gum_log"
+    }
+  }
+}

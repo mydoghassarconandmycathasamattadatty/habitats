@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "planks",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "habitat:gum_wood"
+    }
+  ],
+  "result": {
+    "id": "habitat:gum_planks",
+    "count": 4
+  }
+}

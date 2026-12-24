@@ -1,0 +1,11 @@
+{
+  "_fv": 73,
+  "_type": "tab",
+  "definition": {
+    "name": "Habitat",
+    "icon": {
+      "value": "Blocks.CHISELED_TUFF_BRICKS"
+    },
+    "showSearch": false
+  }
+}

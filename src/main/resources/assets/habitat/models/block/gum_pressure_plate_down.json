@@ -1,0 +1,8 @@
+{
+  "parent": "block/pressure_plate_down",
+  "textures": {
+    "particle": "habitat:block/gum_planks",
+    "texture": "habitat:block/gum_planks"
+  },
+  "render_type": "solid"
+}

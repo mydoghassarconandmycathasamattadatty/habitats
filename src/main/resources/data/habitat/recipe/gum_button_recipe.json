@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "wooden_button",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "habitat:gum_planks"
+    }
+  ],
+  "result": {
+    "id": "habitat:gum_button",
+    "count": 1
+  }
+}

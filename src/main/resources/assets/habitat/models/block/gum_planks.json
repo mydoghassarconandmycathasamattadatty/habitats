@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "habitat:block/gumplanks",
+    "particle": "habitat:block/gumplanks"
+  },
+  "render_type": "solid"
+}

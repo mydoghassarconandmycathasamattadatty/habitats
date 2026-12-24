@@ -18,6 +18,7 @@ import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.FriendlyByteBuf;
 
+import net.mcreator.habitat.init.HabitatModTabs;
 import net.mcreator.habitat.init.HabitatModItems;
 import net.mcreator.habitat.init.HabitatModBlocks;
 
@@ -42,6 +43,8 @@ public class HabitatMod {
 		HabitatModBlocks.REGISTRY.register(modEventBus);
 
 		HabitatModItems.REGISTRY.register(modEventBus);
+
+		HabitatModTabs.REGISTRY.register(modEventBus);
 
 		// Start of user code block mod init
 		// End of user code block mod init

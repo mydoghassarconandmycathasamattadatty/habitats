@@ -1,0 +1,10 @@
+{
+  "parent": "block/stairs",
+  "textures": {
+    "particle": "habitat:block/gumplanks",
+    "bottom": "habitat:block/gumplanks",
+    "top": "habitat:block/gumplanks",
+    "side": "habitat:block/gumplanks"
+  },
+  "render_type": "solid"
+}

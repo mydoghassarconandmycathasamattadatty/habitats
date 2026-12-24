@@ -1,0 +1,8 @@
+{
+  "parent": "block/fence_post",
+  "textures": {
+    "texture": "habitat:block/gum_planks",
+    "particle": "habitat:block/gum_planks"
+  },
+  "render_type": "solid"
+}

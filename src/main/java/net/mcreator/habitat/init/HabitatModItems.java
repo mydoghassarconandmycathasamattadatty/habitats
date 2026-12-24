@@ -16,7 +16,16 @@ import net.mcreator.habitat.HabitatMod;
 
 public class HabitatModItems {
 	public static final DeferredRegister.Items REGISTRY = DeferredRegister.createItems(HabitatMod.MODID);
-	public static final DeferredItem<Item> POOP = block(HabitatModBlocks.POOP);
+	public static final DeferredItem<Item> GUM_WOOD = block(HabitatModBlocks.GUM_WOOD);
+	public static final DeferredItem<Item> GUM_LOG = block(HabitatModBlocks.GUM_LOG);
+	public static final DeferredItem<Item> GUM_PLANKS = block(HabitatModBlocks.GUM_PLANKS);
+	public static final DeferredItem<Item> GUM_STAIRS = block(HabitatModBlocks.GUM_STAIRS);
+	public static final DeferredItem<Item> GUM_SLAB = block(HabitatModBlocks.GUM_SLAB);
+	public static final DeferredItem<Item> GUM_FENCE = block(HabitatModBlocks.GUM_FENCE);
+	public static final DeferredItem<Item> GUM_FENCE_GATE = block(HabitatModBlocks.GUM_FENCE_GATE);
+	public static final DeferredItem<Item> GUM_PRESSURE_PLATE = block(HabitatModBlocks.GUM_PRESSURE_PLATE);
+	public static final DeferredItem<Item> GUM_BUTTON = block(HabitatModBlocks.GUM_BUTTON);
+	public static final DeferredItem<Item> STRIPPED_GUM_LOG = block(HabitatModBlocks.STRIPPED_GUM_LOG);
 
 	// Start of user code block custom items
 	// End of user code block custom items

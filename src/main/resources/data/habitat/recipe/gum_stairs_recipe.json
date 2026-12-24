@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_stairs",
+  "category": "building",
+  "pattern": [
+    "a  ",
+    "aa ",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "habitat:gum_planks"
+    }
+  },
+  "result": {
+    "id": "habitat:gum_stairs",
+    "count": 4
+  }
+}

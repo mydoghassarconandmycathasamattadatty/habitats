@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "habitat:stripped_gum_log",
+    "habitat:gum_planks",
+    "habitat:gum_log",
+    "habitat:gum_wood"
+  ]
+}

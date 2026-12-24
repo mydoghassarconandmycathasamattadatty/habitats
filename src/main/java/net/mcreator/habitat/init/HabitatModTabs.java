@@ -1,0 +1,54 @@
+
+/*
+ *    MCreator note: This file will be REGENERATED on each build.
+ */
+package net.mcreator.habitat.init;
+
+import net.neoforged.neoforge.registries.DeferredRegister;
+import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.bus.api.SubscribeEvent;
+
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.network.chat.Component;
+import net.minecraft.core.registries.Registries;
+
+import net.mcreator.habitat.HabitatMod;
+
+@EventBusSubscriber(bus = EventBusSubscriber.Bus.MOD)
+public class HabitatModTabs {
+	public static final DeferredRegister<CreativeModeTab> REGISTRY = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, HabitatMod.MODID);
+	public static final DeferredHolder<CreativeModeTab, CreativeModeTab> HABITAT = REGISTRY.register("habitat",
+			() -> CreativeModeTab.builder().title(Component.translatable("item_group.habitat.habitat")).icon(() -> new ItemStack(Blocks.CHISELED_TUFF_BRICKS)).displayItems((parameters, tabData) -> {
+				tabData.accept(HabitatModBlocks.GUM_WOOD.get().asItem());
+				tabData.accept(HabitatModBlocks.GUM_LOG.get().asItem());
+				tabData.accept(HabitatModBlocks.GUM_PLANKS.get().asItem());
+				tabData.accept(HabitatModBlocks.GUM_STAIRS.get().asItem());
+				tabData.accept(HabitatModBlocks.GUM_SLAB.get().asItem());
+				tabData.accept(HabitatModBlocks.GUM_FENCE.get().asItem());
+				tabData.accept(HabitatModBlocks.GUM_FENCE_GATE.get().asItem());
+				tabData.accept(HabitatModBlocks.GUM_PRESSURE_PLATE.get().asItem());
+				tabData.accept(HabitatModBlocks.GUM_BUTTON.get().asItem());
+				tabData.accept(HabitatModBlocks.STRIPPED_GUM_LOG.get().asItem());
+			}).build());
+
+	@SubscribeEvent
+	public static void buildTabContentsVanilla(BuildCreativeModeTabContentsEvent tabData) {
+		if (tabData.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
+			tabData.accept(HabitatModBlocks.GUM_WOOD.get().asItem());
+			tabData.accept(HabitatModBlocks.GUM_LOG.get().asItem());
+			tabData.accept(HabitatModBlocks.GUM_PLANKS.get().asItem());
+			tabData.accept(HabitatModBlocks.GUM_STAIRS.get().asItem());
+			tabData.accept(HabitatModBlocks.GUM_SLAB.get().asItem());
+			tabData.accept(HabitatModBlocks.GUM_FENCE.get().asItem());
+			tabData.accept(HabitatModBlocks.GUM_FENCE_GATE.get().asItem());
+			tabData.accept(HabitatModBlocks.GUM_PRESSURE_PLATE.get().asItem());
+			tabData.accept(HabitatModBlocks.GUM_BUTTON.get().asItem());
+			tabData.accept(HabitatModBlocks.STRIPPED_GUM_LOG.get().asItem());
+		}
+	}
+}
