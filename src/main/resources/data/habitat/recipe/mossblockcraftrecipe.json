@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "habitat:moss"
+    },
+    {
+      "item": "habitat:moss"
+    },
+    {
+      "item": "habitat:moss"
+    },
+    {
+      "item": "habitat:moss"
+    }
+  ],
+  "result": {
+    "id": "minecraft:moss_block",
+    "count": 1
+  }
+}

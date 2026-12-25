@@ -10,6 +10,7 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.DoubleHighBlockItem;
 import net.minecraft.world.item.BlockItem;
 
 import net.mcreator.habitat.HabitatMod;
@@ -30,10 +31,15 @@ public class HabitatModItems {
 	public static final DeferredItem<Item> GUM_LEAVES = block(HabitatModBlocks.GUM_LEAVES);
 	public static final DeferredItem<Item> FALLEN_GUM_LEAVES = block(HabitatModBlocks.FALLEN_GUM_LEAVES);
 	public static final DeferredItem<Item> MOSS = block(HabitatModBlocks.MOSS);
+	public static final DeferredItem<Item> GUM_DOOR = doubleBlock(HabitatModBlocks.GUM_DOOR);
 
 	// Start of user code block custom items
 	// End of user code block custom items
 	private static DeferredItem<Item> block(DeferredHolder<Block, Block> block) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties()));
+	}
+
+	private static DeferredItem<Item> doubleBlock(DeferredHolder<Block, Block> block) {
+		return REGISTRY.register(block.getId().getPath(), () -> new DoubleHighBlockItem(block.get(), new Item.Properties()));
 	}
 }

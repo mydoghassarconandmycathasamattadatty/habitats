@@ -38,6 +38,7 @@ public class HabitatModTabs {
 				tabData.accept(HabitatModBlocks.GUM_LEAVES.get().asItem());
 				tabData.accept(HabitatModBlocks.FALLEN_GUM_LEAVES.get().asItem());
 				tabData.accept(HabitatModBlocks.MOSS.get().asItem());
+				tabData.accept(HabitatModBlocks.GUM_DOOR.get().asItem());
 			}).build());
 
 	@SubscribeEvent

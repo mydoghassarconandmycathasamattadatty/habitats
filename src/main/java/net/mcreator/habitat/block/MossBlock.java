@@ -51,7 +51,7 @@ public class MossBlock extends FlowerBlock {
 				|| groundState.is(HabitatModBlocks.STRIPPED_GUM_LOG.get()) || groundState.is(Blocks.OAK_LOG) || groundState.is(Blocks.SPRUCE_LOG) || groundState.is(Blocks.BIRCH_LOG) || groundState.is(Blocks.JUNGLE_LOG)
 				|| groundState.is(Blocks.ACACIA_LOG) || groundState.is(Blocks.DARK_OAK_LOG) || groundState.is(Blocks.MANGROVE_LOG) || groundState.is(Blocks.CHERRY_LOG) || groundState.is(Blocks.STRIPPED_OAK_LOG)
 				|| groundState.is(Blocks.STRIPPED_SPRUCE_LOG) || groundState.is(Blocks.STRIPPED_BIRCH_LOG) || groundState.is(Blocks.STRIPPED_JUNGLE_LOG) || groundState.is(Blocks.STRIPPED_ACACIA_LOG) || groundState.is(Blocks.STRIPPED_DARK_OAK_LOG)
-				|| groundState.is(Blocks.STRIPPED_MANGROVE_LOG) || groundState.is(Blocks.STRIPPED_CHERRY_LOG);
+				|| groundState.is(Blocks.STRIPPED_MANGROVE_LOG) || groundState.is(Blocks.STRIPPED_CHERRY_LOG) || groundState.is(Blocks.GRAVEL);
 	}
 
 	@Override

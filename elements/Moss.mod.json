@@ -202,6 +202,9 @@
       },
       {
         "value": "Blocks.STRIPPED_CHERRY_LOG"
+      },
+      {
+        "value": "Blocks.GRAVEL"
       }
     ],
     "isBonemealable": false,
