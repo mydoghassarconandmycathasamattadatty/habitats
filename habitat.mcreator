@@ -383,6 +383,52 @@
           }
         ]
       }
+    },
+    {
+      "name": "MossBlockAdded",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "moss_block_added",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/habitat/procedures/MossBlockAddedProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Moss",
+      "type": "plant",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "moss",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/habitat/blockstates/moss.json",
+          "src/main/resources/assets/habitat/models/block/moss.json",
+          "src/main/resources/assets/habitat/models/item/moss.json",
+          "src/main/resources/data/habitat/loot_table/blocks/moss.json",
+          "src/main/java/net/mcreator/habitat/block/MossBlock.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -419,12 +465,30 @@
       "Items.GOLDEN_AXE"
     ]
   },
-  "tab_element_order": {},
+  "tab_element_order": {
+    "CUSTOM:Habitat": [
+      "GumWood",
+      "GumLog",
+      "GumPlanks",
+      "GumStairs",
+      "GumSlab",
+      "GumFence",
+      "GumFenceGate",
+      "GumPressurePlate",
+      "GumButton",
+      "StrippedGumLog",
+      "StrippedGumWood",
+      "GumLeaves",
+      "FallenGumLeaves",
+      "Moss"
+    ]
+  },
   "language_map": {
     "en_us": {
       "block.habitat.gum_wood": "Gum Wood",
-      "block.habitat.stripped_gum_wood": "Stripped Gum Log",
+      "block.habitat.moss": "Moss",
       "block.habitat.stripped_gum_log": "Stripped Gum Log",
+      "block.habitat.stripped_gum_wood": "Stripped Gum Log",
       "block.habitat.gum_planks": "Gum Planks",
       "block.habitat.gum_leaves": "Gum Leaves",
       "block.habitat.gum_slab": "Gum Slab",

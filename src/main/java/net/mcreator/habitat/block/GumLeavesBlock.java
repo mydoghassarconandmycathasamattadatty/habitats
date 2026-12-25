@@ -18,7 +18,7 @@ import net.mcreator.habitat.init.HabitatModBlocks;
 
 public class GumLeavesBlock extends LeavesBlock {
 	public GumLeavesBlock() {
-		super(BlockBehaviour.Properties.of().sound(SoundType.AZALEA_LEAVES).strength(0.1f).noOcclusion());
+		super(BlockBehaviour.Properties.of().sound(SoundType.AZALEA_LEAVES).strength(0.2f, 0.1f).noOcclusion());
 	}
 
 	@Override

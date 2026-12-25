@@ -1,0 +1,10 @@
+{
+  "parent": "habitat:custom/moss",
+  "textures": {
+    "all": "habitat:block/moss",
+    "particle": "habitat:block/moss",
+    "1": "habitat:block/moss",
+    "missing": "habitat:block/moss"
+  },
+  "render_type": "cutout"
+}

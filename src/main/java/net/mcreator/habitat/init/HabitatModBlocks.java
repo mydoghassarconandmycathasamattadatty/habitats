@@ -15,6 +15,7 @@ import net.minecraft.world.level.block.Block;
 
 import net.mcreator.habitat.block.StrippedGumWoodBlock;
 import net.mcreator.habitat.block.StrippedGumLogBlock;
+import net.mcreator.habitat.block.MossBlock;
 import net.mcreator.habitat.block.GumWoodBlock;
 import net.mcreator.habitat.block.GumStairsBlock;
 import net.mcreator.habitat.block.GumSlabBlock;
@@ -43,6 +44,7 @@ public class HabitatModBlocks {
 	public static final DeferredBlock<Block> STRIPPED_GUM_WOOD = REGISTRY.register("stripped_gum_wood", StrippedGumWoodBlock::new);
 	public static final DeferredBlock<Block> GUM_LEAVES = REGISTRY.register("gum_leaves", GumLeavesBlock::new);
 	public static final DeferredBlock<Block> FALLEN_GUM_LEAVES = REGISTRY.register("fallen_gum_leaves", FallenGumLeavesBlock::new);
+	public static final DeferredBlock<Block> MOSS = REGISTRY.register("moss", MossBlock::new);
 
 	// Start of user code block custom blocks
 	// End of user code block custom blocks

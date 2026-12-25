@@ -29,6 +29,7 @@ public class HabitatModItems {
 	public static final DeferredItem<Item> STRIPPED_GUM_WOOD = block(HabitatModBlocks.STRIPPED_GUM_WOOD);
 	public static final DeferredItem<Item> GUM_LEAVES = block(HabitatModBlocks.GUM_LEAVES);
 	public static final DeferredItem<Item> FALLEN_GUM_LEAVES = block(HabitatModBlocks.FALLEN_GUM_LEAVES);
+	public static final DeferredItem<Item> MOSS = block(HabitatModBlocks.MOSS);
 
 	// Start of user code block custom items
 	// End of user code block custom items
