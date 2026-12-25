@@ -14,7 +14,8 @@
           "src/main/resources/assets/habitat/models/block/gum_wood.json",
           "src/main/resources/assets/habitat/models/item/gum_wood.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumLog",
@@ -30,7 +31,8 @@
           "src/main/resources/assets/habitat/blockstates/gum_log.json",
           "src/main/resources/assets/habitat/models/block/gum_log.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumPlanks",
@@ -46,7 +48,8 @@
           "src/main/resources/data/habitat/loot_table/blocks/gum_planks.json",
           "src/main/resources/assets/habitat/blockstates/gum_planks.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumStairs",
@@ -64,7 +67,8 @@
           "src/main/resources/data/habitat/loot_table/blocks/gum_stairs.json",
           "src/main/resources/assets/habitat/models/block/gum_stairs_outer.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumSlab",
@@ -82,7 +86,8 @@
           "src/main/resources/data/habitat/loot_table/blocks/gum_slab.json",
           "src/main/resources/assets/habitat/models/block/gum_slab_top.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumFence",
@@ -100,7 +105,8 @@
           "src/main/resources/data/habitat/loot_table/blocks/gum_fence.json",
           "src/main/resources/assets/habitat/models/block/gum_fence.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumFenceGate",
@@ -119,7 +125,8 @@
           "src/main/resources/assets/habitat/blockstates/gum_fence_gate.json",
           "src/main/resources/assets/habitat/models/block/gum_fence_gate_wall.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumPressurePlate",
@@ -136,7 +143,8 @@
           "src/main/resources/assets/habitat/models/block/gum_pressure_plate.json",
           "src/main/java/net/mcreator/habitat/block/GumPressurePlateBlock.java"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumButton",
@@ -154,7 +162,8 @@
           "src/main/java/net/mcreator/habitat/block/GumButtonBlock.java",
           "src/main/resources/assets/habitat/blockstates/gum_button.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumWoodRecipe",
@@ -166,7 +175,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_wood_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumPlanksLogRecipe",
@@ -178,7 +188,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_planks_log_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumPlanksWoodRecipe",
@@ -190,7 +201,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_planks_wood_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumStairsRecipe",
@@ -202,7 +214,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_stairs_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumSlabRecipe",
@@ -214,7 +227,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_slab_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumFenceRecipe",
@@ -226,7 +240,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_fence_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumFenceGateRecipe",
@@ -238,7 +253,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_fence_gate_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumPressurePlateRecipe",
@@ -250,7 +266,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_pressure_plate_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumButtonRecipe",
@@ -262,7 +279,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_button_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumStickRecipe",
@@ -274,12 +292,13 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_stick_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "StrippedGumLog",
       "type": "block",
-      "compiles": false,
+      "compiles": true,
       "locked_code": false,
       "registry_name": "stripped_gum_log",
       "metadata": {
@@ -290,7 +309,8 @@
           "src/main/resources/data/habitat/loot_table/blocks/stripped_gum_log.json",
           "src/main/resources/assets/habitat/models/block/stripped_gum_log.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "Habitat",
@@ -305,7 +325,7 @@
     {
       "name": "StrippedGumWood",
       "type": "block",
-      "compiles": false,
+      "compiles": true,
       "locked_code": false,
       "registry_name": "stripped_gum_wood",
       "metadata": {
@@ -316,12 +336,13 @@
           "src/main/resources/assets/habitat/models/block/stripped_gum_wood.json",
           "src/main/resources/assets/habitat/blockstates/stripped_gum_wood.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumLeaves",
       "type": "block",
-      "compiles": false,
+      "compiles": true,
       "locked_code": false,
       "registry_name": "gum_leaves",
       "metadata": {
@@ -332,12 +353,13 @@
           "src/main/resources/assets/habitat/models/block/gum_leaves.json",
           "src/main/java/net/mcreator/habitat/block/GumLeavesBlock.java"
         ]
-      }
+      },
+      "path": "~/plants"
     },
     {
       "name": "FallenGumLeaves",
       "type": "plant",
-      "compiles": false,
+      "compiles": true,
       "locked_code": false,
       "registry_name": "fallen_gum_leaves",
       "metadata": {
@@ -348,12 +370,13 @@
           "src/main/resources/assets/habitat/blockstates/fallen_gum_leaves.json",
           "src/main/resources/assets/habitat/models/item/fallen_gum_leaves.json"
         ]
-      }
+      },
+      "path": "~/plants"
     },
     {
       "name": "Axerightclick",
       "type": "procedure",
-      "compiles": false,
+      "compiles": true,
       "locked_code": false,
       "registry_name": "axerightclick",
       "metadata": {
@@ -382,12 +405,13 @@
             "type": "world"
           }
         ]
-      }
+      },
+      "path": "~/procedure"
     },
     {
       "name": "MossBlockAdded",
       "type": "procedure",
-      "compiles": false,
+      "compiles": true,
       "locked_code": false,
       "registry_name": "moss_block_added",
       "metadata": {
@@ -412,12 +436,13 @@
             "type": "world"
           }
         ]
-      }
+      },
+      "path": "~/procedure"
     },
     {
       "name": "Moss",
       "type": "plant",
-      "compiles": false,
+      "compiles": true,
       "locked_code": false,
       "registry_name": "moss",
       "metadata": {
@@ -428,12 +453,13 @@
           "src/main/resources/data/habitat/loot_table/blocks/moss.json",
           "src/main/java/net/mcreator/habitat/block/MossBlock.java"
         ]
-      }
+      },
+      "path": "~/plants"
     },
     {
       "name": "GumLeavesBlockDestroyedByPlayer",
       "type": "procedure",
-      "compiles": false,
+      "compiles": true,
       "locked_code": false,
       "registry_name": "gum_leaves_block_destroyed_by_player",
       "metadata": {
@@ -494,7 +520,7 @@
     {
       "name": "GumDoor",
       "type": "block",
-      "compiles": false,
+      "compiles": true,
       "locked_code": false,
       "registry_name": "gum_door",
       "metadata": {
@@ -572,10 +598,10 @@
   },
   "language_map": {
     "en_us": {
-      "block.habitat.gum_wood": "Gum Wood",
       "block.habitat.moss": "Moss",
-      "block.habitat.stripped_gum_log": "Stripped Gum Log",
+      "block.habitat.gum_wood": "Gum Wood",
       "block.habitat.stripped_gum_wood": "Stripped Gum Log",
+      "block.habitat.stripped_gum_log": "Stripped Gum Log",
       "block.habitat.gum_planks": "Gum Planks",
       "block.habitat.gum_leaves": "Gum Leaves",
       "block.habitat.gum_slab": "Gum Slab",
