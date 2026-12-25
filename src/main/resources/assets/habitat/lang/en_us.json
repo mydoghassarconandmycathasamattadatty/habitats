@@ -1,8 +1,8 @@
 {
-  "block.habitat.moss": "Moss",
   "block.habitat.gum_wood": "Gum Wood",
-  "block.habitat.stripped_gum_log": "Stripped Gum Log",
+  "block.habitat.moss": "Moss",
   "block.habitat.stripped_gum_wood": "Stripped Gum Log",
+  "block.habitat.stripped_gum_log": "Stripped Gum Log",
   "block.habitat.gum_planks": "Gum Planks",
   "block.habitat.gum_leaves": "Gum Leaves",
   "block.habitat.gum_slab": "Gum Slab",
@@ -12,6 +12,7 @@
   "block.habitat.gum_log": "Gum Log",
   "block.habitat.gum_fence": "Gum Fence",
   "block.habitat.gum_button": "Gum Button",
+  "block.habitat.gum_door": "Gum Door",
   "block.habitat.gum_stairs": "Gum Stairs",
   "block.habitat.gum_fence_gate": "Gum Fence Gate"
 }

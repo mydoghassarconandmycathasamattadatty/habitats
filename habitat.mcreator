@@ -8,13 +8,14 @@
       "registry_name": "gum_wood",
       "metadata": {
         "files": [
+          "src/main/resources/assets/habitat/blockstates/gum_wood.json",
+          "src/main/resources/assets/habitat/models/item/gum_wood.json",
           "src/main/resources/data/habitat/loot_table/blocks/gum_wood.json",
           "src/main/java/net/mcreator/habitat/block/GumWoodBlock.java",
-          "src/main/resources/assets/habitat/blockstates/gum_wood.json",
-          "src/main/resources/assets/habitat/models/block/gum_wood.json",
-          "src/main/resources/assets/habitat/models/item/gum_wood.json"
+          "src/main/resources/assets/habitat/models/block/gum_wood.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumLog",
@@ -27,10 +28,11 @@
           "src/main/java/net/mcreator/habitat/block/GumLogBlock.java",
           "src/main/resources/data/habitat/loot_table/blocks/gum_log.json",
           "src/main/resources/assets/habitat/models/item/gum_log.json",
-          "src/main/resources/assets/habitat/blockstates/gum_log.json",
-          "src/main/resources/assets/habitat/models/block/gum_log.json"
+          "src/main/resources/assets/habitat/models/block/gum_log.json",
+          "src/main/resources/assets/habitat/blockstates/gum_log.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumPlanks",
@@ -46,7 +48,8 @@
           "src/main/resources/data/habitat/loot_table/blocks/gum_planks.json",
           "src/main/resources/assets/habitat/blockstates/gum_planks.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumStairs",
@@ -56,15 +59,16 @@
       "registry_name": "gum_stairs",
       "metadata": {
         "files": [
+          "src/main/resources/assets/habitat/models/block/gum_stairs_inner.json",
+          "src/main/resources/data/habitat/loot_table/blocks/gum_stairs.json",
           "src/main/resources/assets/habitat/blockstates/gum_stairs.json",
+          "src/main/java/net/mcreator/habitat/block/GumStairsBlock.java",
           "src/main/resources/assets/habitat/models/item/gum_stairs.json",
           "src/main/resources/assets/habitat/models/block/gum_stairs.json",
-          "src/main/resources/assets/habitat/models/block/gum_stairs_inner.json",
-          "src/main/java/net/mcreator/habitat/block/GumStairsBlock.java",
-          "src/main/resources/data/habitat/loot_table/blocks/gum_stairs.json",
           "src/main/resources/assets/habitat/models/block/gum_stairs_outer.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumSlab",
@@ -75,14 +79,15 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/habitat/models/block/gum_slab_full.json",
+          "src/main/resources/data/habitat/loot_table/blocks/gum_slab.json",
           "src/main/resources/assets/habitat/models/item/gum_slab.json",
           "src/main/resources/assets/habitat/blockstates/gum_slab.json",
-          "src/main/resources/assets/habitat/models/block/gum_slab.json",
           "src/main/java/net/mcreator/habitat/block/GumSlabBlock.java",
-          "src/main/resources/data/habitat/loot_table/blocks/gum_slab.json",
+          "src/main/resources/assets/habitat/models/block/gum_slab.json",
           "src/main/resources/assets/habitat/models/block/gum_slab_top.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumFence",
@@ -92,15 +97,16 @@
       "registry_name": "gum_fence",
       "metadata": {
         "files": [
-          "src/main/resources/assets/habitat/models/item/gum_fence.json",
-          "src/main/resources/assets/habitat/models/block/gum_fence_post.json",
-          "src/main/resources/assets/habitat/blockstates/gum_fence.json",
           "src/main/resources/assets/habitat/models/block/gum_fence_inventory.json",
           "src/main/java/net/mcreator/habitat/block/GumFenceBlock.java",
+          "src/main/resources/assets/habitat/models/block/gum_fence.json",
+          "src/main/resources/assets/habitat/models/block/gum_fence_post.json",
+          "src/main/resources/assets/habitat/blockstates/gum_fence.json",
           "src/main/resources/data/habitat/loot_table/blocks/gum_fence.json",
-          "src/main/resources/assets/habitat/models/block/gum_fence.json"
+          "src/main/resources/assets/habitat/models/item/gum_fence.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumFenceGate",
@@ -110,16 +116,17 @@
       "registry_name": "gum_fence_gate",
       "metadata": {
         "files": [
-          "src/main/resources/assets/habitat/models/block/gum_fence_gate.json",
-          "src/main/resources/assets/habitat/models/block/gum_fence_gate_wall_open.json",
-          "src/main/resources/assets/habitat/models/block/gum_fence_gate_open.json",
-          "src/main/java/net/mcreator/habitat/block/GumFenceGateBlock.java",
           "src/main/resources/data/habitat/loot_table/blocks/gum_fence_gate.json",
+          "src/main/java/net/mcreator/habitat/block/GumFenceGateBlock.java",
+          "src/main/resources/assets/habitat/models/block/gum_fence_gate_open.json",
           "src/main/resources/assets/habitat/models/item/gum_fence_gate.json",
-          "src/main/resources/assets/habitat/blockstates/gum_fence_gate.json",
-          "src/main/resources/assets/habitat/models/block/gum_fence_gate_wall.json"
+          "src/main/resources/assets/habitat/models/block/gum_fence_gate_wall_open.json",
+          "src/main/resources/assets/habitat/models/block/gum_fence_gate_wall.json",
+          "src/main/resources/assets/habitat/models/block/gum_fence_gate.json",
+          "src/main/resources/assets/habitat/blockstates/gum_fence_gate.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumPressurePlate",
@@ -130,13 +137,14 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/habitat/blockstates/gum_pressure_plate.json",
-          "src/main/resources/assets/habitat/models/block/gum_pressure_plate_down.json",
           "src/main/resources/data/habitat/loot_table/blocks/gum_pressure_plate.json",
+          "src/main/java/net/mcreator/habitat/block/GumPressurePlateBlock.java",
           "src/main/resources/assets/habitat/models/item/gum_pressure_plate.json",
           "src/main/resources/assets/habitat/models/block/gum_pressure_plate.json",
-          "src/main/java/net/mcreator/habitat/block/GumPressurePlateBlock.java"
+          "src/main/resources/assets/habitat/models/block/gum_pressure_plate_down.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumButton",
@@ -146,15 +154,16 @@
       "registry_name": "gum_button",
       "metadata": {
         "files": [
-          "src/main/resources/assets/habitat/models/block/gum_button_inventory.json",
+          "src/main/resources/assets/habitat/models/block/gum_button_pressed.json",
           "src/main/resources/assets/habitat/models/item/gum_button.json",
           "src/main/resources/assets/habitat/models/block/gum_button.json",
-          "src/main/resources/data/habitat/loot_table/blocks/gum_button.json",
-          "src/main/resources/assets/habitat/models/block/gum_button_pressed.json",
+          "src/main/resources/assets/habitat/models/block/gum_button_inventory.json",
           "src/main/java/net/mcreator/habitat/block/GumButtonBlock.java",
+          "src/main/resources/data/habitat/loot_table/blocks/gum_button.json",
           "src/main/resources/assets/habitat/blockstates/gum_button.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumWoodRecipe",
@@ -166,7 +175,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_wood_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumPlanksLogRecipe",
@@ -178,7 +188,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_planks_log_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumPlanksWoodRecipe",
@@ -190,7 +201,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_planks_wood_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumStairsRecipe",
@@ -202,7 +214,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_stairs_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumSlabRecipe",
@@ -214,7 +227,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_slab_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumFenceRecipe",
@@ -226,7 +240,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_fence_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumFenceGateRecipe",
@@ -238,7 +253,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_fence_gate_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumPressurePlateRecipe",
@@ -250,7 +266,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_pressure_plate_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumButtonRecipe",
@@ -262,7 +279,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_button_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "GumStickRecipe",
@@ -274,7 +292,8 @@
         "files": [
           "src/main/resources/data/habitat/recipe/gum_stick_recipe.json"
         ]
-      }
+      },
+      "path": "~/recipes"
     },
     {
       "name": "StrippedGumLog",
@@ -290,7 +309,8 @@
           "src/main/resources/assets/habitat/models/item/stripped_gum_log.json",
           "src/main/resources/assets/habitat/blockstates/stripped_gum_log.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "Habitat",
@@ -316,7 +336,8 @@
           "src/main/java/net/mcreator/habitat/block/StrippedGumWoodBlock.java",
           "src/main/resources/assets/habitat/models/item/stripped_gum_wood.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "GumLeaves",
@@ -332,7 +353,8 @@
           "src/main/resources/assets/habitat/models/item/gum_leaves.json",
           "src/main/resources/assets/habitat/models/block/gum_leaves.json"
         ]
-      }
+      },
+      "path": "~/blocks"
     },
     {
       "name": "FallenGumLeaves",
@@ -348,7 +370,8 @@
           "src/main/resources/assets/habitat/blockstates/fallen_gum_leaves.json",
           "src/main/java/net/mcreator/habitat/block/FallenGumLeavesBlock.java"
         ]
-      }
+      },
+      "path": "~/plants"
     },
     {
       "name": "MossBlockAdded",
@@ -378,7 +401,8 @@
             "type": "world"
           }
         ]
-      }
+      },
+      "path": "~/procedure"
     },
     {
       "name": "Moss",
@@ -394,7 +418,8 @@
           "src/main/resources/data/habitat/loot_table/blocks/moss.json",
           "src/main/resources/assets/habitat/models/item/moss.json"
         ]
-      }
+      },
+      "path": "~/plants"
     },
     {
       "name": "Axerightclick",
@@ -428,12 +453,13 @@
             "type": "world"
           }
         ]
-      }
+      },
+      "path": "~/procedure"
     },
     {
       "name": "GumLeavesBlockDestroyedByPlayer",
       "type": "procedure",
-      "compiles": false,
+      "compiles": true,
       "locked_code": false,
       "registry_name": "gum_leaves_block_destroyed_by_player",
       "metadata": {
@@ -494,7 +520,7 @@
     {
       "name": "GumDoor",
       "type": "block",
-      "compiles": false,
+      "compiles": true,
       "locked_code": false,
       "registry_name": "gum_door",
       "metadata": {
@@ -559,6 +585,7 @@
       "block.habitat.gum_log": "Gum Log",
       "block.habitat.gum_fence": "Gum Fence",
       "block.habitat.gum_button": "Gum Button",
+      "block.habitat.gum_door": "Gum Door",
       "block.habitat.gum_stairs": "Gum Stairs",
       "block.habitat.gum_fence_gate": "Gum Fence Gate"
     }
