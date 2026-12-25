@@ -279,7 +279,7 @@
     {
       "name": "StrippedGumLog",
       "type": "block",
-      "compiles": true,
+      "compiles": false,
       "locked_code": false,
       "registry_name": "stripped_gum_log",
       "metadata": {
@@ -305,7 +305,7 @@
     {
       "name": "StrippedGumWood",
       "type": "block",
-      "compiles": true,
+      "compiles": false,
       "locked_code": false,
       "registry_name": "stripped_gum_wood",
       "metadata": {
@@ -321,7 +321,7 @@
     {
       "name": "GumLeaves",
       "type": "block",
-      "compiles": true,
+      "compiles": false,
       "locked_code": false,
       "registry_name": "gum_leaves",
       "metadata": {
@@ -337,7 +337,7 @@
     {
       "name": "FallenGumLeaves",
       "type": "plant",
-      "compiles": true,
+      "compiles": false,
       "locked_code": false,
       "registry_name": "fallen_gum_leaves",
       "metadata": {
@@ -353,7 +353,7 @@
     {
       "name": "Axerightclick",
       "type": "procedure",
-      "compiles": true,
+      "compiles": false,
       "locked_code": false,
       "registry_name": "axerightclick",
       "metadata": {
@@ -387,7 +387,7 @@
     {
       "name": "MossBlockAdded",
       "type": "procedure",
-      "compiles": true,
+      "compiles": false,
       "locked_code": false,
       "registry_name": "moss_block_added",
       "metadata": {
@@ -417,7 +417,7 @@
     {
       "name": "Moss",
       "type": "plant",
-      "compiles": true,
+      "compiles": false,
       "locked_code": false,
       "registry_name": "moss",
       "metadata": {
@@ -433,7 +433,7 @@
     {
       "name": "GumLeavesBlockDestroyedByPlayer",
       "type": "procedure",
-      "compiles": true,
+      "compiles": false,
       "locked_code": false,
       "registry_name": "gum_leaves_block_destroyed_by_player",
       "metadata": {
@@ -494,7 +494,7 @@
     {
       "name": "GumDoor",
       "type": "block",
-      "compiles": true,
+      "compiles": false,
       "locked_code": false,
       "registry_name": "gum_door",
       "metadata": {
@@ -514,27 +514,6 @@
         ]
       },
       "path": "~/blocks"
-    },
-    {
-      "name": "GumLeafLitter",
-      "type": "animatedblock",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "gum_leaf_litter",
-      "metadata": {
-        "files": [
-          "src/main/java/net/mcreator/habitat/block/model/GumLeafLitterDisplayModel.java",
-          "src/main/resources/assets/habitat/blockstates/gum_leaf_litter.json",
-          "src/main/java/net/mcreator/habitat/block/model/GumLeafLitterBlockModel.java",
-          "src/main/java/net/mcreator/habitat/block/display/GumLeafLitterDisplayItem.java",
-          "src/main/java/net/mcreator/habitat/block/entity/GumLeafLitterTileEntity.java",
-          "src/main/resources/assets/habitat/models/item/gum_leaf_litter.json",
-          "src/main/resources/assets/habitat/models/custom/gum_leaf_litter_particle.json",
-          "src/main/java/net/mcreator/habitat/block/renderer/GumLeafLitterDisplayItemRenderer.java",
-          "src/main/java/net/mcreator/habitat/block/GumLeafLitterBlock.java",
-          "src/main/java/net/mcreator/habitat/block/renderer/GumLeafLitterTileRenderer.java"
-        ]
-      }
     }
   ],
   "variable_elements": [],
@@ -593,10 +572,10 @@
   },
   "language_map": {
     "en_us": {
-      "block.habitat.moss": "Moss",
       "block.habitat.gum_wood": "Gum Wood",
-      "block.habitat.stripped_gum_wood": "Stripped Gum Log",
+      "block.habitat.moss": "Moss",
       "block.habitat.stripped_gum_log": "Stripped Gum Log",
+      "block.habitat.stripped_gum_wood": "Stripped Gum Log",
       "block.habitat.gum_planks": "Gum Planks",
       "block.habitat.gum_leaves": "Gum Leaves",
       "block.habitat.gum_slab": "Gum Slab",
