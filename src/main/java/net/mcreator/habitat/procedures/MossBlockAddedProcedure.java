@@ -1,6 +1,13 @@
 package net.mcreator.habitat.procedures;
 
-import net.neoforged.bus.api.Event;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.item.ItemEntity;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.core.BlockPos;
+
+import net.mcreator.habitat.init.HabitatModBlocks;
 
 public class MossBlockAddedProcedure {
 	public static void execute(LevelAccessor world, double x, double y, double z) {
