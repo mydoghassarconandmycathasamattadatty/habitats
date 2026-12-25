@@ -15,6 +15,7 @@ import net.minecraft.world.level.block.Block;
 
 import net.mcreator.habitat.block.StrippedGumWoodBlock;
 import net.mcreator.habitat.block.StrippedGumLogBlock;
+import net.mcreator.habitat.block.MossBlock;
 import net.mcreator.habitat.block.GumWoodBlock;
 import net.mcreator.habitat.block.GumStairsBlock;
 import net.mcreator.habitat.block.GumSlabBlock;
@@ -22,10 +23,10 @@ import net.mcreator.habitat.block.GumPressurePlateBlock;
 import net.mcreator.habitat.block.GumPlanksBlock;
 import net.mcreator.habitat.block.GumLogBlock;
 import net.mcreator.habitat.block.GumLeavesBlock;
-import net.mcreator.habitat.block.GumLeafLitterBlock;
 import net.mcreator.habitat.block.GumFenceGateBlock;
 import net.mcreator.habitat.block.GumFenceBlock;
 import net.mcreator.habitat.block.GumButtonBlock;
+import net.mcreator.habitat.block.FallenGumLeavesBlock;
 import net.mcreator.habitat.HabitatMod;
 
 public class HabitatModBlocks {
@@ -40,9 +41,10 @@ public class HabitatModBlocks {
 	public static final DeferredBlock<Block> GUM_PRESSURE_PLATE = REGISTRY.register("gum_pressure_plate", GumPressurePlateBlock::new);
 	public static final DeferredBlock<Block> GUM_BUTTON = REGISTRY.register("gum_button", GumButtonBlock::new);
 	public static final DeferredBlock<Block> STRIPPED_GUM_LOG = REGISTRY.register("stripped_gum_log", StrippedGumLogBlock::new);
-	public static final DeferredBlock<Block> GUM_LEAF_LITTER = REGISTRY.register("gum_leaf_litter", GumLeafLitterBlock::new);
 	public static final DeferredBlock<Block> STRIPPED_GUM_WOOD = REGISTRY.register("stripped_gum_wood", StrippedGumWoodBlock::new);
 	public static final DeferredBlock<Block> GUM_LEAVES = REGISTRY.register("gum_leaves", GumLeavesBlock::new);
+	public static final DeferredBlock<Block> FALLEN_GUM_LEAVES = REGISTRY.register("fallen_gum_leaves", FallenGumLeavesBlock::new);
+	public static final DeferredBlock<Block> MOSS = REGISTRY.register("moss", MossBlock::new);
 
 	// Start of user code block custom blocks
 	// End of user code block custom blocks

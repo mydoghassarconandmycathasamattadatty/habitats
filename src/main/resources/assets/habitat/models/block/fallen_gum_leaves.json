@@ -1,0 +1,10 @@
+{
+  "parent": "habitat:custom/fallenleaflitternotint",
+  "textures": {
+    "all": "habitat:block/deadleaflitter",
+    "particle": "habitat:block/deadleaflitter",
+    "0": "habitat:block/deadleaflitter",
+    "missing": "habitat:block/deadleaflitter"
+  },
+  "render_type": "cutout"
+}

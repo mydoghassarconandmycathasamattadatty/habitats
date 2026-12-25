@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "1": "moss",
+        "missing": "moss"
+      },
+      "name": "default"
+    }
+  }
+}

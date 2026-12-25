@@ -12,7 +12,6 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.BlockItem;
 
-import net.mcreator.habitat.block.display.GumLeafLitterDisplayItem;
 import net.mcreator.habitat.HabitatMod;
 
 public class HabitatModItems {
@@ -27,9 +26,10 @@ public class HabitatModItems {
 	public static final DeferredItem<Item> GUM_PRESSURE_PLATE = block(HabitatModBlocks.GUM_PRESSURE_PLATE);
 	public static final DeferredItem<Item> GUM_BUTTON = block(HabitatModBlocks.GUM_BUTTON);
 	public static final DeferredItem<Item> STRIPPED_GUM_LOG = block(HabitatModBlocks.STRIPPED_GUM_LOG);
-	public static final DeferredItem<Item> GUM_LEAF_LITTER = REGISTRY.register(HabitatModBlocks.GUM_LEAF_LITTER.getId().getPath(), () -> new GumLeafLitterDisplayItem(HabitatModBlocks.GUM_LEAF_LITTER.get(), new Item.Properties()));
 	public static final DeferredItem<Item> STRIPPED_GUM_WOOD = block(HabitatModBlocks.STRIPPED_GUM_WOOD);
 	public static final DeferredItem<Item> GUM_LEAVES = block(HabitatModBlocks.GUM_LEAVES);
+	public static final DeferredItem<Item> FALLEN_GUM_LEAVES = block(HabitatModBlocks.FALLEN_GUM_LEAVES);
+	public static final DeferredItem<Item> MOSS = block(HabitatModBlocks.MOSS);
 
 	// Start of user code block custom items
 	// End of user code block custom items
