@@ -1,0 +1,9 @@
+{
+  "parent": "block/door_bottom_left",
+  "textures": {
+    "particle": "habitat:block/doorbottom",
+    "bottom": "habitat:block/doorbottom",
+    "top": "habitat:block/doortop"
+  },
+  "render_type": "solid"
+}

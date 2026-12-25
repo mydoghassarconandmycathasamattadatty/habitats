@@ -1,26 +1,7 @@
 
 package net.mcreator.habitat.block;
 
-import net.minecraft.world.phys.shapes.VoxelShape;
-import net.minecraft.world.phys.shapes.CollisionContext;
-import net.minecraft.world.phys.Vec3;
-import net.minecraft.world.level.material.PushReaction;
-import net.minecraft.world.level.material.MapColor;
-import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.block.SoundType;
-import net.minecraft.world.level.block.FlowerBlock;
-import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.LevelReader;
-import net.minecraft.world.level.Level;
-import net.minecraft.world.level.BlockGetter;
-import net.minecraft.world.effect.MobEffects;
-import net.minecraft.core.Direction;
-import net.minecraft.core.BlockPos;
-
-import net.mcreator.habitat.procedures.MossBlockAddedProcedure;
-import net.mcreator.habitat.init.HabitatModBlocks;
+import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
 
 public class MossBlock extends FlowerBlock {
 	public MossBlock() {
@@ -51,7 +32,7 @@ public class MossBlock extends FlowerBlock {
 				|| groundState.is(HabitatModBlocks.STRIPPED_GUM_LOG.get()) || groundState.is(Blocks.OAK_LOG) || groundState.is(Blocks.SPRUCE_LOG) || groundState.is(Blocks.BIRCH_LOG) || groundState.is(Blocks.JUNGLE_LOG)
 				|| groundState.is(Blocks.ACACIA_LOG) || groundState.is(Blocks.DARK_OAK_LOG) || groundState.is(Blocks.MANGROVE_LOG) || groundState.is(Blocks.CHERRY_LOG) || groundState.is(Blocks.STRIPPED_OAK_LOG)
 				|| groundState.is(Blocks.STRIPPED_SPRUCE_LOG) || groundState.is(Blocks.STRIPPED_BIRCH_LOG) || groundState.is(Blocks.STRIPPED_JUNGLE_LOG) || groundState.is(Blocks.STRIPPED_ACACIA_LOG) || groundState.is(Blocks.STRIPPED_DARK_OAK_LOG)
-				|| groundState.is(Blocks.STRIPPED_MANGROVE_LOG) || groundState.is(Blocks.STRIPPED_CHERRY_LOG);
+				|| groundState.is(Blocks.STRIPPED_MANGROVE_LOG) || groundState.is(Blocks.STRIPPED_CHERRY_LOG) || groundState.is(Blocks.GRAVEL);
 	}
 
 	@Override
