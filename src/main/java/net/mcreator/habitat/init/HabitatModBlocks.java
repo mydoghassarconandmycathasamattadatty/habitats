@@ -56,9 +56,9 @@ public class HabitatModBlocks {
 	public static final DeferredBlock<Block> GUM_TRAP_DOOR = REGISTRY.register("gum_trap_door", GumTrapDoorBlock::new);
 	public static final DeferredBlock<Block> CATTAIL = REGISTRY.register("cattail", CattailBlock::new);
 	public static final DeferredBlock<Block> TWIG = REGISTRY.register("twig", TwigBlock::new);
-	public static final DeferredBlock<Block> TWIGVAR_2 = REGISTRY.register("twigvar_2", Twigvar2Block::new);
 	public static final DeferredBlock<Block> TWIGVER_3 = REGISTRY.register("twigver_3", Twigver3Block::new);
 	public static final DeferredBlock<Block> TWIGV_4 = REGISTRY.register("twigv_4", Twigv4Block::new);
+	public static final DeferredBlock<Block> TWIGVAR_2 = REGISTRY.register("twigvar_2", Twigvar2Block::new);
 
 	// Start of user code block custom blocks
 	// End of user code block custom blocks

@@ -33,13 +33,13 @@ public class HabitatModTabs {
 				tabData.accept(HabitatModBlocks.GUM_FENCE_GATE.get().asItem());
 				tabData.accept(HabitatModBlocks.GUM_PRESSURE_PLATE.get().asItem());
 				tabData.accept(HabitatModBlocks.GUM_BUTTON.get().asItem());
-				tabData.accept(HabitatModBlocks.GUM_DOOR.get().asItem());
-				tabData.accept(HabitatModBlocks.GUM_TRAP_DOOR.get().asItem());
 				tabData.accept(HabitatModBlocks.STRIPPED_GUM_LOG.get().asItem());
 				tabData.accept(HabitatModBlocks.STRIPPED_GUM_WOOD.get().asItem());
 				tabData.accept(HabitatModBlocks.GUM_LEAVES.get().asItem());
-				tabData.accept(HabitatModBlocks.MOSS.get().asItem());
 				tabData.accept(HabitatModBlocks.FALLEN_GUM_LEAVES.get().asItem());
+				tabData.accept(HabitatModBlocks.MOSS.get().asItem());
+				tabData.accept(HabitatModBlocks.GUM_DOOR.get().asItem());
+				tabData.accept(HabitatModBlocks.GUM_TRAP_DOOR.get().asItem());
 				tabData.accept(HabitatModBlocks.CATTAIL.get().asItem());
 				tabData.accept(HabitatModBlocks.TWIG.get().asItem());
 			}).build());

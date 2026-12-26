@@ -35,9 +35,9 @@ public class HabitatModItems {
 	public static final DeferredItem<Item> GUM_TRAP_DOOR = block(HabitatModBlocks.GUM_TRAP_DOOR);
 	public static final DeferredItem<Item> CATTAIL = doubleBlock(HabitatModBlocks.CATTAIL);
 	public static final DeferredItem<Item> TWIG = block(HabitatModBlocks.TWIG);
-	public static final DeferredItem<Item> TWIGVAR_2 = block(HabitatModBlocks.TWIGVAR_2);
 	public static final DeferredItem<Item> TWIGVER_3 = block(HabitatModBlocks.TWIGVER_3);
 	public static final DeferredItem<Item> TWIGV_4 = block(HabitatModBlocks.TWIGV_4);
+	public static final DeferredItem<Item> TWIGVAR_2 = block(HabitatModBlocks.TWIGVAR_2);
 
 	// Start of user code block custom items
 	// End of user code block custom items

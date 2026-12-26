@@ -564,27 +564,6 @@
       "path": "~/blocks"
     },
     {
-      "name": "Cattail",
-      "type": "plant",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "cattail",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/habitat/models/block/cattail.json",
-          "src/main/java/net/mcreator/habitat/block/CattailBlock.java",
-          "src/main/resources/assets/habitat/blockstates/cattail.json",
-          "src/main/resources/data/habitat/loot_table/blocks/cattail.json",
-          "src/main/resources/data/habitat/neoforge/biome_modifier/cattail_biome_modifier.json",
-          "src/main/resources/assets/habitat/models/block/cattail_bottom.json",
-          "src/main/resources/assets/habitat/models/item/cattail.json",
-          "src/main/resources/data/habitat/worldgen/configured_feature/cattail.json",
-          "src/main/resources/data/habitat/worldgen/placed_feature/cattail.json"
-        ]
-      },
-      "path": "~/plants"
-    },
-    {
       "name": "CattailPlantAdded",
       "type": "procedure",
       "compiles": true,
@@ -616,6 +595,58 @@
       "path": "~/blocks"
     },
     {
+      "name": "TwigPlantAdded",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "twig_plant_added",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/habitat/procedures/TwigPlantAddedProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/plants"
+    },
+    {
+      "name": "Cattail",
+      "type": "plant",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cattail",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/habitat/models/block/cattail.json",
+          "src/main/java/net/mcreator/habitat/block/CattailBlock.java",
+          "src/main/resources/assets/habitat/blockstates/cattail.json",
+          "src/main/resources/data/habitat/loot_table/blocks/cattail.json",
+          "src/main/resources/data/habitat/neoforge/biome_modifier/cattail_biome_modifier.json",
+          "src/main/resources/assets/habitat/models/block/cattail_bottom.json",
+          "src/main/resources/assets/habitat/models/item/cattail.json",
+          "src/main/resources/data/habitat/worldgen/configured_feature/cattail.json",
+          "src/main/resources/data/habitat/worldgen/placed_feature/cattail.json"
+        ]
+      },
+      "path": "~/plants"
+    },
+    {
       "name": "Twig",
       "type": "plant",
       "compiles": true,
@@ -631,26 +662,6 @@
           "src/main/java/net/mcreator/habitat/block/TwigBlock.java",
           "src/main/resources/data/habitat/neoforge/biome_modifier/twig_biome_modifier.json",
           "src/main/resources/data/habitat/loot_table/blocks/twig.json"
-        ]
-      },
-      "path": "~/plants"
-    },
-    {
-      "name": "Twigvar2",
-      "type": "plant",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "twigvar_2",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/habitat/loot_table/blocks/twigvar_2.json",
-          "src/main/resources/assets/habitat/models/block/twigvar_2.json",
-          "src/main/resources/assets/habitat/blockstates/twigvar_2.json",
-          "src/main/java/net/mcreator/habitat/block/Twigvar2Block.java",
-          "src/main/resources/assets/habitat/models/item/twigvar_2.json",
-          "src/main/resources/data/habitat/worldgen/placed_feature/twigvar_2.json",
-          "src/main/resources/data/habitat/neoforge/biome_modifier/twigvar_2_biome_modifier.json",
-          "src/main/resources/data/habitat/worldgen/configured_feature/twigvar_2.json"
         ]
       },
       "path": "~/plants"
@@ -696,32 +707,21 @@
       "path": "~/plants"
     },
     {
-      "name": "TwigPlantAdded",
-      "type": "procedure",
+      "name": "Twigvar2",
+      "type": "plant",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "twig_plant_added",
+      "registry_name": "twigvar_2",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/habitat/procedures/TwigPlantAddedProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
+          "src/main/resources/data/habitat/loot_table/blocks/twigvar_2.json",
+          "src/main/resources/assets/habitat/models/block/twigvar_2.json",
+          "src/main/resources/assets/habitat/blockstates/twigvar_2.json",
+          "src/main/java/net/mcreator/habitat/block/Twigvar2Block.java",
+          "src/main/resources/assets/habitat/models/item/twigvar_2.json",
+          "src/main/resources/data/habitat/worldgen/placed_feature/twigvar_2.json",
+          "src/main/resources/data/habitat/neoforge/biome_modifier/twigvar_2_biome_modifier.json",
+          "src/main/resources/data/habitat/worldgen/configured_feature/twigvar_2.json"
         ]
       },
       "path": "~/plants"
@@ -774,13 +774,13 @@
       "GumFenceGate",
       "GumPressurePlate",
       "GumButton",
-      "GumDoor",
-      "GumTrapDoor",
       "StrippedGumLog",
       "StrippedGumWood",
       "GumLeaves",
-      "Moss",
       "FallenGumLeaves",
+      "Moss",
+      "GumDoor",
+      "GumTrapDoor",
       "Cattail",
       "Twig"
     ]
