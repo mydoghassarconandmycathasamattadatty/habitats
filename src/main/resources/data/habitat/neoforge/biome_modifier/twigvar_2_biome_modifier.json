@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "forest",
+    "dark_forest"
+  ],
+  "features": "habitat:twigvar_2",
+  "step": "vegetal_decoration"
+}

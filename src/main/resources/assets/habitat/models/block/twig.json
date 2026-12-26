@@ -1,0 +1,10 @@
+{
+  "parent": "habitat:custom/twig",
+  "textures": {
+    "all": "habitat:block/twig",
+    "particle": "habitat:block/twig",
+    "11": "habitat:block/twig",
+    "missing": "habitat:block/twig"
+  },
+  "render_type": "cutout"
+}

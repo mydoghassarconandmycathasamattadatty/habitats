@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_orientable_trapdoor_top",
+  "textures": {
+    "texture": "habitat:block/gumtrapdoor",
+    "particle": "habitat:block/gumtrapdoor"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "11": "twigv2",
+        "missing": "twigv2"
+      },
+      "name": "default"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "swamp",
+    "mangrove_swamp",
+    "river"
+  ],
+  "features": "habitat:cattail",
+  "step": "vegetal_decoration"
+}

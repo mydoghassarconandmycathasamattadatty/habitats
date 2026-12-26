@@ -208,11 +208,21 @@
       }
     ],
     "isBonemealable": false,
-    "frequencyOnChunks": 5,
-    "generateFeature": false,
-    "restrictionBiomes": [],
+    "frequencyOnChunks": 7,
+    "generateFeature": true,
+    "restrictionBiomes": [
+      {
+        "value": "redwood_taiga"
+      },
+      {
+        "value": "mutated_redwood_taiga"
+      },
+      {
+        "value": "lush_caves"
+      }
+    ],
     "generationType": "Flower",
-    "patchSize": 64,
+    "patchSize": 250,
     "generateAtAnyHeight": false,
     "onBlockAdded": {
       "name": "MossBlockAdded"

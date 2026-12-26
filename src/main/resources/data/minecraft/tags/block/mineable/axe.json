@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "habitat:gum_trap_door",
     "habitat:gum_door",
     "habitat:stripped_gum_wood",
     "habitat:stripped_gum_log",

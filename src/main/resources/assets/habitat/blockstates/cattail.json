@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=upper": {
+      "model": "habitat:block/cattail"
+    },
+    "half=lower": {
+      "model": "habitat:block/cattail_bottom"
+    }
+  }
+}

@@ -13,10 +13,15 @@ import net.neoforged.api.distmarker.Dist;
 
 import net.minecraft.world.level.block.Block;
 
+import net.mcreator.habitat.block.Twigver3Block;
+import net.mcreator.habitat.block.Twigvar2Block;
+import net.mcreator.habitat.block.Twigv4Block;
+import net.mcreator.habitat.block.TwigBlock;
 import net.mcreator.habitat.block.StrippedGumWoodBlock;
 import net.mcreator.habitat.block.StrippedGumLogBlock;
 import net.mcreator.habitat.block.MossBlock;
 import net.mcreator.habitat.block.GumWoodBlock;
+import net.mcreator.habitat.block.GumTrapDoorBlock;
 import net.mcreator.habitat.block.GumStairsBlock;
 import net.mcreator.habitat.block.GumSlabBlock;
 import net.mcreator.habitat.block.GumPressurePlateBlock;
@@ -28,6 +33,7 @@ import net.mcreator.habitat.block.GumFenceBlock;
 import net.mcreator.habitat.block.GumDoorBlock;
 import net.mcreator.habitat.block.GumButtonBlock;
 import net.mcreator.habitat.block.FallenGumLeavesBlock;
+import net.mcreator.habitat.block.CattailBlock;
 import net.mcreator.habitat.HabitatMod;
 
 public class HabitatModBlocks {
@@ -47,6 +53,12 @@ public class HabitatModBlocks {
 	public static final DeferredBlock<Block> FALLEN_GUM_LEAVES = REGISTRY.register("fallen_gum_leaves", FallenGumLeavesBlock::new);
 	public static final DeferredBlock<Block> MOSS = REGISTRY.register("moss", MossBlock::new);
 	public static final DeferredBlock<Block> GUM_DOOR = REGISTRY.register("gum_door", GumDoorBlock::new);
+	public static final DeferredBlock<Block> GUM_TRAP_DOOR = REGISTRY.register("gum_trap_door", GumTrapDoorBlock::new);
+	public static final DeferredBlock<Block> CATTAIL = REGISTRY.register("cattail", CattailBlock::new);
+	public static final DeferredBlock<Block> TWIG = REGISTRY.register("twig", TwigBlock::new);
+	public static final DeferredBlock<Block> TWIGVAR_2 = REGISTRY.register("twigvar_2", Twigvar2Block::new);
+	public static final DeferredBlock<Block> TWIGVER_3 = REGISTRY.register("twigver_3", Twigver3Block::new);
+	public static final DeferredBlock<Block> TWIGV_4 = REGISTRY.register("twigv_4", Twigv4Block::new);
 
 	// Start of user code block custom blocks
 	// End of user code block custom blocks

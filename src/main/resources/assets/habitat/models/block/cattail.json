@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "habitat:block/cattailtop",
+    "particle": "habitat:block/cattailtop"
+  },
+  "render_type": "cutout"
+}
