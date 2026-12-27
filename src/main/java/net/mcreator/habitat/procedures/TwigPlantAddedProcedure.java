@@ -1,6 +1,11 @@
 package net.mcreator.habitat.procedures;
 
-import net.neoforged.bus.api.Event;
+import net.minecraft.world.level.block.state.properties.Property;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.core.BlockPos;
+
+import net.mcreator.habitat.init.HabitatModBlocks;
 
 public class TwigPlantAddedProcedure {
 	public static void execute(LevelAccessor world, double x, double y, double z) {
@@ -10,7 +15,7 @@ public class TwigPlantAddedProcedure {
 			if (varient > 0.75) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = HabitatModItems.DELETED_MOD_ELEMENT.get().defaultBlockState();
+					BlockState _bs = HabitatModBlocks.TWIGVAR_2.get().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -25,7 +30,7 @@ public class TwigPlantAddedProcedure {
 			} else if (varient > 0.5) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = HabitatModItems.DELETED_MOD_ELEMENT.get().defaultBlockState();
+					BlockState _bs = HabitatModBlocks.TWIGVER_3.get().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
@@ -40,7 +45,7 @@ public class TwigPlantAddedProcedure {
 			} else if (varient > 0.25) {
 				{
 					BlockPos _bp = BlockPos.containing(x, y, z);
-					BlockState _bs = HabitatModItems.DELETED_MOD_ELEMENT.get().defaultBlockState();
+					BlockState _bs = HabitatModBlocks.TWIGV_4.get().defaultBlockState();
 					BlockState _bso = world.getBlockState(_bp);
 					for (Property<?> _propertyOld : _bso.getProperties()) {
 						Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());

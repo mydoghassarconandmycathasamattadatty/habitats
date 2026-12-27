@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "habitat:block/tree_fern_log_top",
+    "up": "habitat:block/tree_fern_log_top",
+    "north": "habitat:block/tree_fern_log_side",
+    "east": "habitat:block/tree_fern_log_side",
+    "south": "habitat:block/tree_fern_log_side",
+    "west": "habitat:block/tree_fern_log_side",
+    "particle": "habitat:block/tree_fern_log_top"
+  },
+  "render_type": "solid"
+}

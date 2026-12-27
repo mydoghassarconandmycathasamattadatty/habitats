@@ -1,0 +1,8 @@
+{
+  "parent": "block/fence_inventory",
+  "textures": {
+    "texture": "habitat:block/tree_fern_planks",
+    "particle": "habitat:block/tree_fern_planks"
+  },
+  "render_type": "solid"
+}

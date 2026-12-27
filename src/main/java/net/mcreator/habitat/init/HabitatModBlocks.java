@@ -17,6 +17,17 @@ import net.mcreator.habitat.block.Twigver3Block;
 import net.mcreator.habitat.block.Twigvar2Block;
 import net.mcreator.habitat.block.Twigv4Block;
 import net.mcreator.habitat.block.TwigBlock;
+import net.mcreator.habitat.block.Tree_FernStairsBlock;
+import net.mcreator.habitat.block.Tree_FernSlabBlock;
+import net.mcreator.habitat.block.Tree_FernPressurePlateBlock;
+import net.mcreator.habitat.block.Tree_FernPlanksBlock;
+import net.mcreator.habitat.block.Tree_FernFenceGateBlock;
+import net.mcreator.habitat.block.Tree_FernFenceBlock;
+import net.mcreator.habitat.block.Tree_FernButtonBlock;
+import net.mcreator.habitat.block.TreeFernLogBundleBlockBlock;
+import net.mcreator.habitat.block.TreeFernLogBlock;
+import net.mcreator.habitat.block.StrippedTreeFernLogBundleBlock;
+import net.mcreator.habitat.block.StrippedTreeFernLogBlock;
 import net.mcreator.habitat.block.StrippedGumWoodBlock;
 import net.mcreator.habitat.block.StrippedGumLogBlock;
 import net.mcreator.habitat.block.MossBlock;
@@ -24,6 +35,7 @@ import net.mcreator.habitat.block.GumWoodBlock;
 import net.mcreator.habitat.block.GumTrapDoorBlock;
 import net.mcreator.habitat.block.GumStairsBlock;
 import net.mcreator.habitat.block.GumSlabBlock;
+import net.mcreator.habitat.block.GumSaplingBlock;
 import net.mcreator.habitat.block.GumPressurePlateBlock;
 import net.mcreator.habitat.block.GumPlanksBlock;
 import net.mcreator.habitat.block.GumLogBlock;
@@ -34,6 +46,7 @@ import net.mcreator.habitat.block.GumDoorBlock;
 import net.mcreator.habitat.block.GumButtonBlock;
 import net.mcreator.habitat.block.FallenGumLeavesBlock;
 import net.mcreator.habitat.block.CattailBlock;
+import net.mcreator.habitat.block.BushyTreeFernLogBlock;
 import net.mcreator.habitat.HabitatMod;
 
 public class HabitatModBlocks {
@@ -59,6 +72,19 @@ public class HabitatModBlocks {
 	public static final DeferredBlock<Block> TWIGVER_3 = REGISTRY.register("twigver_3", Twigver3Block::new);
 	public static final DeferredBlock<Block> TWIGV_4 = REGISTRY.register("twigv_4", Twigv4Block::new);
 	public static final DeferredBlock<Block> TWIGVAR_2 = REGISTRY.register("twigvar_2", Twigvar2Block::new);
+	public static final DeferredBlock<Block> GUM_SAPLING = REGISTRY.register("gum_sapling", GumSaplingBlock::new);
+	public static final DeferredBlock<Block> TREE_FERN_LOG = REGISTRY.register("tree_fern_log", TreeFernLogBlock::new);
+	public static final DeferredBlock<Block> BUSHY_TREE_FERN_LOG = REGISTRY.register("bushy_tree_fern_log", BushyTreeFernLogBlock::new);
+	public static final DeferredBlock<Block> TREE_FERN_PLANKS = REGISTRY.register("tree_fern_planks", Tree_FernPlanksBlock::new);
+	public static final DeferredBlock<Block> TREE_FERN_STAIRS = REGISTRY.register("tree_fern_stairs", Tree_FernStairsBlock::new);
+	public static final DeferredBlock<Block> TREE_FERN_SLAB = REGISTRY.register("tree_fern_slab", Tree_FernSlabBlock::new);
+	public static final DeferredBlock<Block> TREE_FERN_FENCE = REGISTRY.register("tree_fern_fence", Tree_FernFenceBlock::new);
+	public static final DeferredBlock<Block> TREE_FERN_FENCE_GATE = REGISTRY.register("tree_fern_fence_gate", Tree_FernFenceGateBlock::new);
+	public static final DeferredBlock<Block> TREE_FERN_PRESSURE_PLATE = REGISTRY.register("tree_fern_pressure_plate", Tree_FernPressurePlateBlock::new);
+	public static final DeferredBlock<Block> TREE_FERN_BUTTON = REGISTRY.register("tree_fern_button", Tree_FernButtonBlock::new);
+	public static final DeferredBlock<Block> TREE_FERN_LOG_BUNDLE_BLOCK = REGISTRY.register("tree_fern_log_bundle_block", TreeFernLogBundleBlockBlock::new);
+	public static final DeferredBlock<Block> STRIPPED_TREE_FERN_LOG_BUNDLE = REGISTRY.register("stripped_tree_fern_log_bundle", StrippedTreeFernLogBundleBlock::new);
+	public static final DeferredBlock<Block> STRIPPED_TREE_FERN_LOG = REGISTRY.register("stripped_tree_fern_log", StrippedTreeFernLogBlock::new);
 
 	// Start of user code block custom blocks
 	// End of user code block custom blocks

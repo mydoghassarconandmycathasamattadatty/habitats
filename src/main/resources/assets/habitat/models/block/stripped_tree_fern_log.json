@@ -1,0 +1,9 @@
+{
+  "parent": "habitat:custom/treefernlogstrip",
+  "textures": {
+    "all": "habitat:block/strip",
+    "particle": "habitat:block/treefernbundlestripped",
+    "0": "habitat:block/strip"
+  },
+  "render_type": "cutout"
+}

@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "habitat:tree_fern_stairs",
     "habitat:gum_stairs"
   ]
 }

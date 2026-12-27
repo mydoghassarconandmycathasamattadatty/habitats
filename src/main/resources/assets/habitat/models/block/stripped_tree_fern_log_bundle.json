@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "habitat:block/treefernbundlestripped",
+    "up": "habitat:block/treefernbundlestripped",
+    "north": "habitat:block/strippedtreefern",
+    "east": "habitat:block/strippedtreefern",
+    "south": "habitat:block/strippedtreefern",
+    "west": "habitat:block/strippedtreefern",
+    "particle": "habitat:block/treefernbundlestripped"
+  },
+  "render_type": "solid"
+}

@@ -1,6 +1,12 @@
 {
   "replace": false,
   "values": [
+    "habitat:stripped_tree_fern_log",
+    "habitat:stripped_tree_fern_log_bundle",
+    "habitat:tree_fern_log_bundle_block",
+    "habitat:tree_fern_planks",
+    "habitat:bushy_tree_fern_log",
+    "habitat:tree_fern_log",
     "habitat:gum_trap_door",
     "habitat:gum_door",
     "habitat:stripped_gum_wood",

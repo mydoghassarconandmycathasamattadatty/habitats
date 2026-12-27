@@ -1,7 +1,7 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "habitat:block/doorbottom"
+    "layer0": "habitat:item/door"
   },
-  "render_type": "solid"
+  "render_type": "translucent"
 }

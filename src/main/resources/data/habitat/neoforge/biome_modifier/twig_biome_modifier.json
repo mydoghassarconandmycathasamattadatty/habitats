@@ -2,7 +2,9 @@
   "type": "neoforge:add_features",
   "biomes": [
     "forest",
-    "dark_forest"
+    "dark_forest",
+    "old_growth_pine_taiga",
+    "old_growth_spruce_taiga"
   ],
   "features": "habitat:twig",
   "step": "vegetal_decoration"

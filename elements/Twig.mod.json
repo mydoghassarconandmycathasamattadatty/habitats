@@ -1504,7 +1504,7 @@
       }
     ],
     "isBonemealable": false,
-    "frequencyOnChunks": 30,
+    "frequencyOnChunks": 25,
     "generateFeature": true,
     "restrictionBiomes": [
       {
@@ -1512,6 +1512,12 @@
       },
       {
         "value": "roofed_forest"
+      },
+      {
+        "value": "redwood_taiga"
+      },
+      {
+        "value": "mutated_redwood_taiga"
       }
     ],
     "generationType": "Flower",

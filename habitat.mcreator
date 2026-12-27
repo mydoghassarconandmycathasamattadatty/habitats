@@ -725,6 +725,428 @@
         ]
       },
       "path": "~/plants"
+    },
+    {
+      "name": "Grub",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "grub",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/habitat/item/GrubItem.java",
+          "src/main/resources/assets/habitat/models/item/grub.json"
+        ]
+      },
+      "path": "~/items"
+    },
+    {
+      "name": "GumSapling",
+      "type": "plant",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gum_sapling",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/habitat/loot_table/blocks/gum_sapling.json",
+          "src/main/resources/assets/habitat/blockstates/gum_sapling.json",
+          "src/main/resources/assets/habitat/models/block/gum_sapling.json",
+          "src/main/java/net/mcreator/habitat/block/GumSaplingBlock.java",
+          "src/main/resources/assets/habitat/models/item/gum_sapling.json"
+        ]
+      },
+      "path": "~/plants"
+    },
+    {
+      "name": "TreeFernLog",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_log",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/habitat/block/TreeFernLogBlock.java",
+          "src/main/resources/assets/habitat/blockstates/tree_fern_log.json",
+          "src/main/resources/data/habitat/loot_table/blocks/tree_fern_log.json",
+          "src/main/resources/assets/habitat/models/item/tree_fern_log.json",
+          "src/main/resources/assets/habitat/models/block/tree_fern_log.json"
+        ]
+      },
+      "path": "~/plants"
+    },
+    {
+      "name": "BushyTreeFernLog",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bushy_tree_fern_log",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/habitat/block/BushyTreeFernLogBlock.java",
+          "src/main/resources/assets/habitat/models/item/bushy_tree_fern_log.json",
+          "src/main/resources/data/habitat/loot_table/blocks/bushy_tree_fern_log.json",
+          "src/main/resources/assets/habitat/models/block/bushy_tree_fern_log.json",
+          "src/main/resources/assets/habitat/blockstates/bushy_tree_fern_log.json"
+        ]
+      },
+      "path": "~/plants"
+    },
+    {
+      "name": "Tree_FernPlanks",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_planks",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/habitat/models/item/tree_fern_planks.json",
+          "src/main/resources/assets/habitat/blockstates/tree_fern_planks.json",
+          "src/main/java/net/mcreator/habitat/block/Tree_FernPlanksBlock.java",
+          "src/main/resources/data/habitat/loot_table/blocks/tree_fern_planks.json",
+          "src/main/resources/assets/habitat/models/block/tree_fern_planks.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "Tree_FernStairs",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/habitat/models/block/tree_fern_stairs_outer.json",
+          "src/main/resources/assets/habitat/models/block/tree_fern_stairs.json",
+          "src/main/java/net/mcreator/habitat/block/Tree_FernStairsBlock.java",
+          "src/main/resources/assets/habitat/blockstates/tree_fern_stairs.json",
+          "src/main/resources/assets/habitat/models/item/tree_fern_stairs.json",
+          "src/main/resources/assets/habitat/models/block/tree_fern_stairs_inner.json",
+          "src/main/resources/data/habitat/loot_table/blocks/tree_fern_stairs.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "Tree_FernSlab",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_slab",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/habitat/models/block/tree_fern_slab_full.json",
+          "src/main/java/net/mcreator/habitat/block/Tree_FernSlabBlock.java",
+          "src/main/resources/assets/habitat/models/block/tree_fern_slab_top.json",
+          "src/main/resources/assets/habitat/models/block/tree_fern_slab.json",
+          "src/main/resources/data/habitat/loot_table/blocks/tree_fern_slab.json",
+          "src/main/resources/assets/habitat/blockstates/tree_fern_slab.json",
+          "src/main/resources/assets/habitat/models/item/tree_fern_slab.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "Tree_FernFence",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_fence",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/habitat/blockstates/tree_fern_fence.json",
+          "src/main/resources/assets/habitat/models/block/tree_fern_fence.json",
+          "src/main/resources/assets/habitat/models/item/tree_fern_fence.json",
+          "src/main/java/net/mcreator/habitat/block/Tree_FernFenceBlock.java",
+          "src/main/resources/assets/habitat/models/block/tree_fern_fence_post.json",
+          "src/main/resources/data/habitat/loot_table/blocks/tree_fern_fence.json",
+          "src/main/resources/assets/habitat/models/block/tree_fern_fence_inventory.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "Tree_FernFenceGate",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_fence_gate",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/habitat/models/block/tree_fern_fence_gate_wall.json",
+          "src/main/resources/assets/habitat/blockstates/tree_fern_fence_gate.json",
+          "src/main/java/net/mcreator/habitat/block/Tree_FernFenceGateBlock.java",
+          "src/main/resources/assets/habitat/models/item/tree_fern_fence_gate.json",
+          "src/main/resources/assets/habitat/models/block/tree_fern_fence_gate.json",
+          "src/main/resources/assets/habitat/models/block/tree_fern_fence_gate_open.json",
+          "src/main/resources/assets/habitat/models/block/tree_fern_fence_gate_wall_open.json",
+          "src/main/resources/data/habitat/loot_table/blocks/tree_fern_fence_gate.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "Tree_FernPressurePlate",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_pressure_plate",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/habitat/models/block/tree_fern_pressure_plate.json",
+          "src/main/resources/assets/habitat/blockstates/tree_fern_pressure_plate.json",
+          "src/main/java/net/mcreator/habitat/block/Tree_FernPressurePlateBlock.java",
+          "src/main/resources/assets/habitat/models/item/tree_fern_pressure_plate.json",
+          "src/main/resources/assets/habitat/models/block/tree_fern_pressure_plate_down.json",
+          "src/main/resources/data/habitat/loot_table/blocks/tree_fern_pressure_plate.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "Tree_FernButton",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_button",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/habitat/models/item/tree_fern_button.json",
+          "src/main/resources/assets/habitat/blockstates/tree_fern_button.json",
+          "src/main/resources/data/habitat/loot_table/blocks/tree_fern_button.json",
+          "src/main/java/net/mcreator/habitat/block/Tree_FernButtonBlock.java",
+          "src/main/resources/assets/habitat/models/block/tree_fern_button_inventory.json",
+          "src/main/resources/assets/habitat/models/block/tree_fern_button_pressed.json",
+          "src/main/resources/assets/habitat/models/block/tree_fern_button.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "Tree_FernPlanksLogRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_planks_log_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/habitat/recipe/tree_fern_planks_log_recipe.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "Tree_FernPlanksWoodRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_planks_wood_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/habitat/recipe/tree_fern_planks_wood_recipe.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "Tree_FernStairsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_stairs_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/habitat/recipe/tree_fern_stairs_recipe.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "Tree_FernSlabRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_slab_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/habitat/recipe/tree_fern_slab_recipe.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "Tree_FernFenceRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_fence_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/habitat/recipe/tree_fern_fence_recipe.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "Tree_FernFenceGateRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_fence_gate_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/habitat/recipe/tree_fern_fence_gate_recipe.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "Tree_FernPressurePlateRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_pressure_plate_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/habitat/recipe/tree_fern_pressure_plate_recipe.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "Tree_FernButtonRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_button_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/habitat/recipe/tree_fern_button_recipe.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "Tree_FernStickRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_stick_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/habitat/recipe/tree_fern_stick_recipe.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "TreeFernLogBundle",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_log_bundle",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/habitat/recipe/tree_fern_log_bundle.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "TreeFernLogBundleBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tree_fern_log_bundle_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/habitat/models/block/tree_fern_log_bundle_block.json",
+          "src/main/resources/data/habitat/loot_table/blocks/tree_fern_log_bundle_block.json",
+          "src/main/resources/assets/habitat/models/item/tree_fern_log_bundle_block.json",
+          "src/main/resources/assets/habitat/blockstates/tree_fern_log_bundle_block.json",
+          "src/main/java/net/mcreator/habitat/block/TreeFernLogBundleBlockBlock.java"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "StrippedTreeFernLogBundle",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stripped_tree_fern_log_bundle",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/habitat/block/StrippedTreeFernLogBundleBlock.java",
+          "src/main/resources/data/habitat/loot_table/blocks/stripped_tree_fern_log_bundle.json",
+          "src/main/resources/assets/habitat/models/item/stripped_tree_fern_log_bundle.json",
+          "src/main/resources/assets/habitat/models/block/stripped_tree_fern_log_bundle.json",
+          "src/main/resources/assets/habitat/blockstates/stripped_tree_fern_log_bundle.json"
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "StrippedTreeFernLog",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stripped_tree_fern_log",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/habitat/models/item/stripped_tree_fern_log.json",
+          "src/main/resources/assets/habitat/models/block/stripped_tree_fern_log.json",
+          "src/main/resources/data/habitat/loot_table/blocks/stripped_tree_fern_log.json",
+          "src/main/java/net/mcreator/habitat/block/StrippedTreeFernLogBlock.java",
+          "src/main/resources/assets/habitat/blockstates/stripped_tree_fern_log.json"
+        ]
+      },
+      "path": "~/plants"
+    },
+    {
+      "name": "Cattail1",
+      "type": "structure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cattail_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/habitat/worldgen/structure_set/cattail_1.json",
+          "src/main/resources/data/habitat/worldgen/structure/cattail_1.json",
+          "src/main/resources/data/habitat/worldgen/template_pool/cattail_1.json"
+        ]
+      },
+      "path": "~/biome"
+    },
+    {
+      "name": "Catail2",
+      "type": "structure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "catail_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/habitat/worldgen/template_pool/catail_2.json",
+          "src/main/resources/data/habitat/worldgen/structure/catail_2.json",
+          "src/main/resources/data/habitat/worldgen/structure_set/catail_2.json"
+        ]
+      },
+      "path": "~/biome"
+    },
+    {
+      "name": "Cattail3",
+      "type": "structure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cattail_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/habitat/worldgen/template_pool/cattail_3.json",
+          "src/main/resources/data/habitat/worldgen/structure_set/cattail_3.json",
+          "src/main/resources/data/habitat/worldgen/structure/cattail_3.json"
+        ]
+      },
+      "path": "~/biome"
     }
   ],
   "variable_elements": [],
@@ -734,6 +1156,12 @@
       "~CUSTOM:GumLeaves"
     ],
     "BLOCKS:minecraft:mineable/axe": [
+      "~CUSTOM:StrippedTreeFernLog",
+      "~CUSTOM:StrippedTreeFernLogBundle",
+      "~CUSTOM:TreeFernLogBundleBlock",
+      "~CUSTOM:Tree_FernPlanks",
+      "~CUSTOM:BushyTreeFernLog",
+      "~CUSTOM:TreeFernLog",
       "~CUSTOM:GumTrapDoor",
       "~CUSTOM:GumDoor",
       "~CUSTOM:StrippedGumWood",
@@ -743,15 +1171,18 @@
       "~CUSTOM:GumWood"
     ],
     "BLOCKS:minecraft:slabs": [
+      "~CUSTOM:Tree_FernSlab",
       "~CUSTOM:GumSlab"
     ],
     "BLOCKS:minecraft:mineable/hoe": [
       "~CUSTOM:GumLeaves"
     ],
     "BLOCKS:minecraft:fences": [
+      "~CUSTOM:Tree_FernFence",
       "~CUSTOM:GumFence"
     ],
     "BLOCKS:minecraft:stairs": [
+      "~CUSTOM:Tree_FernStairs",
       "~CUSTOM:GumStairs"
     ],
     "ITEMS:minecraft:axe": [
@@ -761,6 +1192,12 @@
       "Items.STONE_AXE",
       "Items.IRON_AXE",
       "Items.GOLDEN_AXE"
+    ],
+    "ITEMS:minecraft:meat": [
+      "~CUSTOM:Grub"
+    ],
+    "BLOCKS:minecraft:saplings": [
+      "~CUSTOM:GumSapling"
     ]
   },
   "tab_element_order": {
@@ -768,6 +1205,8 @@
       "GumWood",
       "GumLog",
       "GumPlanks",
+      "GumDoor",
+      "GumTrapDoor",
       "GumStairs",
       "GumSlab",
       "GumFence",
@@ -779,36 +1218,62 @@
       "GumLeaves",
       "FallenGumLeaves",
       "Moss",
-      "GumDoor",
-      "GumTrapDoor",
       "Cattail",
-      "Twig"
+      "Twig",
+      "Grub",
+      "GumSapling",
+      "TreeFernLog",
+      "BushyTreeFernLog",
+      "TreeFernLogBundleBlock",
+      "Tree_FernPlanks",
+      "Tree_FernStairs",
+      "Tree_FernSlab",
+      "Tree_FernFence",
+      "Tree_FernFenceGate",
+      "Tree_FernPressurePlate",
+      "Tree_FernButton",
+      "StrippedTreeFernLogBundle",
+      "StrippedTreeFernLog"
     ]
   },
   "language_map": {
     "en_us": {
-      "block.habitat.moss": "Moss",
+      "block.habitat.tree_fern_pressure_plate": "Tree_Fern Pressure Plate",
+      "block.habitat.tree_fern_button": "Tree_Fern Button",
+      "block.habitat.bushy_tree_fern_log": "Bushy Tree Fern Log",
       "block.habitat.gum_wood": "Gum Wood",
-      "block.habitat.twigver_3": "Twig",
-      "block.habitat.cattail": "Cattail",
-      "block.habitat.stripped_gum_wood": "Stripped Gum Log",
       "block.habitat.stripped_gum_log": "Stripped Gum Log",
       "block.habitat.gum_planks": "Gum Planks",
+      "block.habitat.tree_fern_planks": "Tree_Fern Planks",
+      "block.habitat.tree_fern_fence": "Tree_Fern Fence",
       "block.habitat.gum_leaves": "Gum Leaves",
-      "block.habitat.gum_slab": "Gum Slab",
       "block.habitat.twigv_4": "Twig",
       "item_group.habitat.habitat": "Habitats",
-      "block.habitat.fallen_gum_leaves": "Fallen Gum Leaves",
       "block.habitat.gum_pressure_plate": "Gum Pressure Plate",
-      "block.habitat.gum_log": "Gum Log",
       "block.habitat.gum_fence": "Gum Fence",
-      "block.habitat.gum_button": "Gum Button",
       "block.habitat.twig": "Twig",
-      "block.habitat.twigvar_2": "Twig",
-      "block.habitat.gum_trap_door": "Gum Trapdoor",
+      "item.habitat.grub": "Grub",
+      "block.habitat.tree_fern_log_bundle_block": "Tree Fern Log Bundle",
       "block.habitat.gum_door": "Gum Door",
+      "block.habitat.gum_sapling": "Gum Sapling",
+      "block.habitat.moss": "Moss",
+      "block.habitat.twigver_3": "Twig",
+      "block.habitat.cattail": "Cattail",
+      "block.habitat.stripped_gum_wood": "Stripped Gum Wood",
+      "block.habitat.tree_fern_log": "Tree Fern Log",
+      "block.habitat.gum_slab": "Gum Slab",
+      "block.habitat.fallen_gum_leaves": "Fallen Gum Leaves",
+      "block.habitat.tree_fern_fence_gate": "Tree_Fern Fence Gate",
+      "block.habitat.gum_log": "Gum Log",
+      "block.habitat.gum_button": "Gum Button",
+      "block.habitat.twigvar_2": "Twig",
+      "block.habitat.tree_fern_slab": "Tree_Fern Slab",
+      "block.habitat.stripped_tree_fern_log": "Stripped Tree Fern Log",
+      "block.habitat.gum_trap_door": "Gum Trapdoor",
+      "block.habitat.stripped_tree_fern_log_bundle": "Stripped Tree Fern Log Bundle",
       "block.habitat.gum_stairs": "Gum Stairs",
-      "block.habitat.gum_fence_gate": "Gum Fence Gate"
+      "block.habitat.gum_fence_gate": "Gum Fence Gate",
+      "block.habitat.tree_fern_stairs": "Tree_Fern Stairs"
     }
   },
   "foldersRoot": {
@@ -832,6 +1297,14 @@
       },
       {
         "name": "plants",
+        "children": []
+      },
+      {
+        "name": "items",
+        "children": []
+      },
+      {
+        "name": "biome",
         "children": []
       }
     ]

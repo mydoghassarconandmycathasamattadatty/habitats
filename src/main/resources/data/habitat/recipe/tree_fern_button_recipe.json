@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "wooden_button",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "habitat:tree_fern_planks"
+    }
+  ],
+  "result": {
+    "id": "habitat:tree_fern_button",
+    "count": 1
+  }
+}

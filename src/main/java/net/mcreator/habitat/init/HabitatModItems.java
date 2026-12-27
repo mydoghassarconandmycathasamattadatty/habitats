@@ -13,6 +13,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.DoubleHighBlockItem;
 import net.minecraft.world.item.BlockItem;
 
+import net.mcreator.habitat.item.GrubItem;
 import net.mcreator.habitat.HabitatMod;
 
 public class HabitatModItems {
@@ -38,6 +39,20 @@ public class HabitatModItems {
 	public static final DeferredItem<Item> TWIGVER_3 = block(HabitatModBlocks.TWIGVER_3);
 	public static final DeferredItem<Item> TWIGV_4 = block(HabitatModBlocks.TWIGV_4);
 	public static final DeferredItem<Item> TWIGVAR_2 = block(HabitatModBlocks.TWIGVAR_2);
+	public static final DeferredItem<Item> GRUB = REGISTRY.register("grub", GrubItem::new);
+	public static final DeferredItem<Item> GUM_SAPLING = block(HabitatModBlocks.GUM_SAPLING);
+	public static final DeferredItem<Item> TREE_FERN_LOG = block(HabitatModBlocks.TREE_FERN_LOG);
+	public static final DeferredItem<Item> BUSHY_TREE_FERN_LOG = block(HabitatModBlocks.BUSHY_TREE_FERN_LOG);
+	public static final DeferredItem<Item> TREE_FERN_PLANKS = block(HabitatModBlocks.TREE_FERN_PLANKS);
+	public static final DeferredItem<Item> TREE_FERN_STAIRS = block(HabitatModBlocks.TREE_FERN_STAIRS);
+	public static final DeferredItem<Item> TREE_FERN_SLAB = block(HabitatModBlocks.TREE_FERN_SLAB);
+	public static final DeferredItem<Item> TREE_FERN_FENCE = block(HabitatModBlocks.TREE_FERN_FENCE);
+	public static final DeferredItem<Item> TREE_FERN_FENCE_GATE = block(HabitatModBlocks.TREE_FERN_FENCE_GATE);
+	public static final DeferredItem<Item> TREE_FERN_PRESSURE_PLATE = block(HabitatModBlocks.TREE_FERN_PRESSURE_PLATE);
+	public static final DeferredItem<Item> TREE_FERN_BUTTON = block(HabitatModBlocks.TREE_FERN_BUTTON);
+	public static final DeferredItem<Item> TREE_FERN_LOG_BUNDLE_BLOCK = block(HabitatModBlocks.TREE_FERN_LOG_BUNDLE_BLOCK);
+	public static final DeferredItem<Item> STRIPPED_TREE_FERN_LOG_BUNDLE = block(HabitatModBlocks.STRIPPED_TREE_FERN_LOG_BUNDLE);
+	public static final DeferredItem<Item> STRIPPED_TREE_FERN_LOG = block(HabitatModBlocks.STRIPPED_TREE_FERN_LOG);
 
 	// Start of user code block custom items
 	// End of user code block custom items

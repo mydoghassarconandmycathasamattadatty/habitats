@@ -17,7 +17,7 @@
     "itemTexture": "",
     "particleTexture": "",
     "blockBase": "Leaves",
-    "tintType": "Foliage",
+    "tintType": "Birch foliage",
     "isItemTinted": true,
     "hasTransparency": false,
     "connectedSides": false,

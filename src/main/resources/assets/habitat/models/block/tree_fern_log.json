@@ -1,0 +1,9 @@
+{
+  "parent": "habitat:custom/treefernlog",
+  "textures": {
+    "all": "habitat:block/treefernlog",
+    "particle": "habitat:block/boundfernlog",
+    "0": "habitat:block/treefernlog"
+  },
+  "render_type": "cutout"
+}

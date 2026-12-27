@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_pressure_plate",
+  "category": "redstone",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "habitat:tree_fern_planks"
+    }
+  },
+  "result": {
+    "id": "habitat:tree_fern_pressure_plate",
+    "count": 1
+  }
+}

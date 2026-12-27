@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "habitat:block/tree_fern_slab"
+    },
+    "type=top": {
+      "model": "habitat:block/tree_fern_slab_top"
+    },
+    "type=double": {
+      "model": "habitat:block/tree_fern_slab_full"
+    }
+  }
+}

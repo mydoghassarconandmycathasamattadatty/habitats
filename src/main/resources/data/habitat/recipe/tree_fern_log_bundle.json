@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "habitat:tree_fern_log"
+    }
+  },
+  "result": {
+    "id": "minecraft:andesite",
+    "count": 1
+  }
+}
