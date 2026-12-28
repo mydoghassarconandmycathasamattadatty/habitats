@@ -2,6 +2,7 @@
 package net.mcreator.habitat.block;
 
 import net.minecraft.world.level.storage.loot.LootParams;
+import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.BlockState;
@@ -12,11 +13,16 @@ import net.minecraft.world.level.block.RenderShape;
 import net.minecraft.world.level.block.EntityBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.BaseEntityBlock;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.core.BlockPos;
 
+import net.mcreator.habitat.procedures.BorrowedDirtBlockDestroyedByPlayerProcedure;
+import net.mcreator.habitat.procedures.BorrowedDirtBlockAddedProcedure;
 import net.mcreator.habitat.init.HabitatModItems;
 import net.mcreator.habitat.init.HabitatModBlockEntities;
 
@@ -38,7 +44,7 @@ public class BorrowedDirtBlock extends BaseEntityBlock implements EntityBlock {
 	public BorrowedDirtBlock() {
 		super(BlockBehaviour.Properties.of()
 
-				.sound(SoundType.GRAVEL).strength(1f, 10f));
+				.sound(SoundType.GRAVEL).strength(0.5f, 10f));
 	}
 
 	@Override
@@ -78,5 +84,24 @@ public class BorrowedDirtBlock extends BaseEntityBlock implements EntityBlock {
 		if (!dropsOriginal.isEmpty())
 			return dropsOriginal;
 		return Collections.singletonList(new ItemStack(HabitatModItems.GRUB.get()));
+	}
+
+	@Override
+	public void onPlace(BlockState blockstate, Level world, BlockPos pos, BlockState oldState, boolean moving) {
+		super.onPlace(blockstate, world, pos, oldState, moving);
+		BorrowedDirtBlockAddedProcedure.execute(world, pos.getX(), pos.getY(), pos.getZ());
+	}
+
+	@Override
+	public boolean onDestroyedByPlayer(BlockState blockstate, Level world, BlockPos pos, Player entity, boolean willHarvest, FluidState fluid) {
+		boolean retval = super.onDestroyedByPlayer(blockstate, world, pos, entity, willHarvest, fluid);
+		BorrowedDirtBlockDestroyedByPlayerProcedure.execute(world, pos.getX(), pos.getY(), pos.getZ(), entity);
+		return retval;
+	}
+
+	@Override
+	public void setPlacedBy(Level world, BlockPos pos, BlockState blockstate, LivingEntity entity, ItemStack itemstack) {
+		super.setPlacedBy(world, pos, blockstate, entity, itemstack);
+		BorrowedDirtBlockAddedProcedure.execute(world, pos.getX(), pos.getY(), pos.getZ());
 	}
 }

@@ -53,7 +53,7 @@
       "value": ""
     },
     "isMeat": true,
-    "isAlwaysEdible": true,
+    "isAlwaysEdible": false,
     "animation": "eat",
     "isMusicDisc": false,
     "musicDiscMusic": {

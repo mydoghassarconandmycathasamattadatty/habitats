@@ -1221,14 +1221,84 @@
       "path": "~/blocks"
     },
     {
-      "name": "GrubItemIsDroppedByPlayer",
+      "name": "Dirttoborrow",
       "type": "procedure",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "grub_item_is_dropped_by_player",
+      "registry_name": "dirttoborrow",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/habitat/procedures/GrubItemIsDroppedByPlayerProcedure.java"
+          "src/main/java/net/mcreator/habitat/procedures/DirttoborrowProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/procedure"
+    },
+    {
+      "name": "BorrowedDirtBlockDestroyedByPlayer",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "borrowed_dirt_block_destroyed_by_player",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/habitat/procedures/BorrowedDirtBlockDestroyedByPlayerProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/blocks"
+    },
+    {
+      "name": "BorrowedDirtBlockAdded",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "borrowed_dirt_block_added",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/habitat/procedures/BorrowedDirtBlockAddedProcedure.java"
         ],
         "dependencies": [
           {
@@ -1249,7 +1319,7 @@
           }
         ]
       },
-      "path": "~/items"
+      "path": "~/blocks"
     }
   ],
   "variable_elements": [],
@@ -1350,8 +1420,8 @@
   "language_map": {
     "en_us": {
       "block.habitat.tree_fern_pressure_plate": "Fern Pressure Plate",
-      "block.habitat.tree_fern_button": "Fern Button",
       "block.habitat.bushy_tree_fern_log": "Bushy Tree Fern Log",
+      "block.habitat.tree_fern_button": "Fern Button",
       "block.habitat.gum_wood": "Gum Wood",
       "block.habitat.stripped_gum_log": "Stripped Gum Log",
       "block.habitat.gum_planks": "Gum Planks",
