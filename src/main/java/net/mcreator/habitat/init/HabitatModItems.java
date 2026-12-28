@@ -14,6 +14,7 @@ import net.minecraft.world.item.DoubleHighBlockItem;
 import net.minecraft.world.item.BlockItem;
 
 import net.mcreator.habitat.item.GrubItem;
+import net.mcreator.habitat.block.display.BorrowedDirtDisplayItem;
 import net.mcreator.habitat.HabitatMod;
 
 public class HabitatModItems {
@@ -53,6 +54,9 @@ public class HabitatModItems {
 	public static final DeferredItem<Item> TREE_FERN_LOG_BUNDLE_BLOCK = block(HabitatModBlocks.TREE_FERN_LOG_BUNDLE_BLOCK);
 	public static final DeferredItem<Item> STRIPPED_TREE_FERN_LOG_BUNDLE = block(HabitatModBlocks.STRIPPED_TREE_FERN_LOG_BUNDLE);
 	public static final DeferredItem<Item> STRIPPED_TREE_FERN_LOG = block(HabitatModBlocks.STRIPPED_TREE_FERN_LOG);
+	public static final DeferredItem<Item> FERN_DOOR = doubleBlock(HabitatModBlocks.FERN_DOOR);
+	public static final DeferredItem<Item> FERN_TRAPDOOR = block(HabitatModBlocks.FERN_TRAPDOOR);
+	public static final DeferredItem<Item> BORROWED_DIRT = REGISTRY.register(HabitatModBlocks.BORROWED_DIRT.getId().getPath(), () -> new BorrowedDirtDisplayItem(HabitatModBlocks.BORROWED_DIRT.get(), new Item.Properties()));
 
 	// Start of user code block custom items
 	// End of user code block custom items

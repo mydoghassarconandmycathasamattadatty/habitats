@@ -1,0 +1,7 @@
+
+{
+  "parent": "habitat:displaysettings/borrowed_dirt",
+  "textures": {
+    "particle": "habitat:block/borrow"
+  }
+}

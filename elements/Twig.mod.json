@@ -1504,7 +1504,7 @@
       }
     ],
     "isBonemealable": false,
-    "frequencyOnChunks": 25,
+    "frequencyOnChunks": 20,
     "generateFeature": true,
     "restrictionBiomes": [
       {

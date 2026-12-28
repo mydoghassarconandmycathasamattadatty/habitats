@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "habitat:custom/borrowed_dirt_particle"
+    }
+  }
+}

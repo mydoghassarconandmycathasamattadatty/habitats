@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": {
+      "item": "habitat:tree_fern_planks"
+    }
+  },
+  "result": {
+    "id": "habitat:fern_door",
+    "count": 3
+  }
+}

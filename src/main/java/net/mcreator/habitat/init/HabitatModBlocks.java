@@ -44,9 +44,12 @@ import net.mcreator.habitat.block.GumFenceGateBlock;
 import net.mcreator.habitat.block.GumFenceBlock;
 import net.mcreator.habitat.block.GumDoorBlock;
 import net.mcreator.habitat.block.GumButtonBlock;
+import net.mcreator.habitat.block.FernTrapdoorBlock;
+import net.mcreator.habitat.block.FernDoorBlock;
 import net.mcreator.habitat.block.FallenGumLeavesBlock;
 import net.mcreator.habitat.block.CattailBlock;
 import net.mcreator.habitat.block.BushyTreeFernLogBlock;
+import net.mcreator.habitat.block.BorrowedDirtBlock;
 import net.mcreator.habitat.HabitatMod;
 
 public class HabitatModBlocks {
@@ -85,6 +88,9 @@ public class HabitatModBlocks {
 	public static final DeferredBlock<Block> TREE_FERN_LOG_BUNDLE_BLOCK = REGISTRY.register("tree_fern_log_bundle_block", TreeFernLogBundleBlockBlock::new);
 	public static final DeferredBlock<Block> STRIPPED_TREE_FERN_LOG_BUNDLE = REGISTRY.register("stripped_tree_fern_log_bundle", StrippedTreeFernLogBundleBlock::new);
 	public static final DeferredBlock<Block> STRIPPED_TREE_FERN_LOG = REGISTRY.register("stripped_tree_fern_log", StrippedTreeFernLogBlock::new);
+	public static final DeferredBlock<Block> FERN_DOOR = REGISTRY.register("fern_door", FernDoorBlock::new);
+	public static final DeferredBlock<Block> FERN_TRAPDOOR = REGISTRY.register("fern_trapdoor", FernTrapdoorBlock::new);
+	public static final DeferredBlock<Block> BORROWED_DIRT = REGISTRY.register("borrowed_dirt", BorrowedDirtBlock::new);
 
 	// Start of user code block custom blocks
 	// End of user code block custom blocks

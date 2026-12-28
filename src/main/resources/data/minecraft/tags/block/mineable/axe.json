@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
+    "habitat:fern_trapdoor",
+    "habitat:fern_door",
     "habitat:stripped_tree_fern_log",
     "habitat:stripped_tree_fern_log_bundle",
     "habitat:tree_fern_log_bundle_block",

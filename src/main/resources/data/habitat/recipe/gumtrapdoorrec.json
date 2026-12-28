@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "habitat:gum_planks"
+    }
+  },
+  "result": {
+    "id": "habitat:gum_trap_door",
+    "count": 2
+  }
+}
